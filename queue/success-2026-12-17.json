@@ -1,0 +1,212 @@
+[
+ {
+  "key": "success-n1-tiktok",
+  "network": "threads",
+  "publish_at": "2026-12-19T01:30:00.000Z",
+  "status": "pending",
+  "product": "TikTok @success_fuel_drive – Infinity Bracelet & Necklace",
+  "caption": "",
+  "first_comment": "",
+  "media_json": "{\"query\": \"mutation P($i: CreatePostInput!) { createPost(input: $i) { ... on PostActionSuccess { post { id } } ... on MutationError { message } } }\", \"variables\": {\"i\": {\"channelId\": \"6afc449bece6dfde5ff68a39\", \"schedulingType\": \"automatic\", \"mode\": \"shareNow\", \"needsApproval\": false, \"text\": \"The bracelet you don't have to take off to wash your hands.\\n\\n✓ Waterproof stainless steel\\n✓ 18K gold plated. No green skin\\n✓ Bracelet, necklace, or both\\n\\nInfinity Bracelet & Necklace, about $15–31. Free tracked shipping to the US, UK, Canada, Australia & Europe.\\nShop: https://lumiva-jewelry.square.site/product/infinity-bracelet-necklace-dainty-18k-gold-waterproof-stainless-steel/GJXNHGBALW4RJVJ6BJD75QTA?utm_source=tiktok&utm_medium=social&utm_campaign=tiktok_success_fuel&utm_content=n1\\n\\n#infinitybracelet #goldjewelry #everydayjewelry #waterproofjewelry #giftforher\", \"assets\": [{\"video\": {\"url\": \"https://raw.githubusercontent.com/danieljames12397-star/product-video-maker/main/assets/videos/dec26/v-n1.mp4\"}}], \"metadata\": {\"tiktok\": {\"isBrandOrganic\": true}}}}}"
+ },
+ {
+  "key": "success-emerald-tiktok",
+  "network": "threads",
+  "publish_at": "2026-12-20T01:30:00.000Z",
+  "status": "pending",
+  "product": "TikTok @success_fuel_drive – Emerald Art Deco Wallpaper",
+  "caption": "",
+  "first_comment": "",
+  "media_json": "{\"query\": \"mutation P($i: CreatePostInput!) { createPost(input: $i) { ... on PostActionSuccess { post { id } } ... on MutationError { message } } }\", \"variables\": {\"i\": {\"channelId\": \"6afc449bece6dfde5ff68a39\", \"schedulingType\": \"automatic\", \"mode\": \"shareNow\", \"needsApproval\": false, \"text\": \"Renting? Your walls don't have to look like it.\\n\\n✓ Peel, stick, done. No paint, no paste\\n✓ Comes off when you move\\n✓ Squeegee included for a smooth finish\\n\\nEmerald Art Deco Wallpaper, from $19.99 on Etsy. Search AlluredHomeCanvas.\\nShop: https://www.etsy.com/listing/4641359848/emerald-green-art-deco-wallpaper-peel?utm_source=tiktok&utm_medium=social&utm_campaign=tiktok_success_fuel&utm_content=emerald\\n\\n#artdecodecor #peelandstickwallpaper #renterfriendly #emeraldgreen #homeoffice\", \"assets\": [{\"video\": {\"url\": \"https://raw.githubusercontent.com/danieljames12397-star/product-video-maker/main/assets/videos/dec26/v-emerald.mp4\"}}], \"metadata\": {\"tiktok\": {\"isBrandOrganic\": true}}}}}"
+ },
+ {
+  "key": "success-n2-tiktok",
+  "network": "threads",
+  "publish_at": "2026-12-21T01:30:00.000Z",
+  "status": "pending",
+  "product": "TikTok @success_fuel_drive – Layered Paperclip Necklace Set",
+  "caption": "",
+  "first_comment": "",
+  "media_json": "{\"query\": \"mutation P($i: CreatePostInput!) { createPost(input: $i) { ... on PostActionSuccess { post { id } } ... on MutationError { message } } }\", \"variables\": {\"i\": {\"channelId\": \"6afc449bece6dfde5ff68a39\", \"schedulingType\": \"automatic\", \"mode\": \"shareNow\", \"needsApproval\": false, \"text\": \"White shirt. Three chains. Done.\\n\\n✓ Wear all three, or just one\\n✓ Waterproof stainless steel\\n✓ Adjustable length\\n\\nLayered Paperclip Necklace Set, about $18. Free tracked shipping to the US, UK, Canada, Australia & Europe.\\nShop: https://lumiva-jewelry.square.site/product/layered-paperclip-necklace-set-3-gold-chains-waterproof-stainless-steel/7OQG3CUYPWS3DRFLGJXCGKFC?utm_source=tiktok&utm_medium=social&utm_campaign=tiktok_success_fuel&utm_content=n2\\n\\n#layerednecklace #paperclipchain #goldnecklace #necklacestack #everydayjewelry\", \"assets\": [{\"video\": {\"url\": \"https://raw.githubusercontent.com/danieljames12397-star/product-video-maker/main/assets/videos/dec26/v-n2.mp4\"}}], \"metadata\": {\"tiktok\": {\"isBrandOrganic\": true}}}}}"
+ },
+ {
+  "key": "success-hydrangea-tiktok",
+  "network": "threads",
+  "publish_at": "2026-12-22T01:30:00.000Z",
+  "status": "pending",
+  "product": "TikTok @success_fuel_drive – Blue Hydrangea Wallpaper",
+  "caption": "",
+  "first_comment": "",
+  "media_json": "{\"query\": \"mutation P($i: CreatePostInput!) { createPost(input: $i) { ... on PostActionSuccess { post { id } } ... on MutationError { message } } }\", \"variables\": {\"i\": {\"channelId\": \"6afc449bece6dfde5ff68a39\", \"schedulingType\": \"automatic\", \"mode\": \"shareNow\", \"needsApproval\": false, \"text\": \"One wall. One afternoon. A whole new bedroom.\\n\\n✓ Peel, stick, done. No paint, no paste\\n✓ Comes off when you move\\n✓ Squeegee included for a smooth finish\\n\\nBlue Hydrangea Wallpaper, from $19.99 on Etsy. Search AlluredHomeCanvas.\\nShop: https://www.etsy.com/listing/4576157099/vintage-botanical-wallpaper-dusty-blue?utm_source=tiktok&utm_medium=social&utm_campaign=tiktok_success_fuel&utm_content=hydrangea\\n\\n#peelandstickwallpaper #hydrangeadecor #renterfriendly #bedroominspo #botanicalwallpaper\", \"assets\": [{\"video\": {\"url\": \"https://raw.githubusercontent.com/danieljames12397-star/product-video-maker/main/assets/videos/dec26/v-hydrangea.mp4\"}}], \"metadata\": {\"tiktok\": {\"isBrandOrganic\": true}}}}}"
+ },
+ {
+  "key": "success-n3-tiktok",
+  "network": "threads",
+  "publish_at": "2026-12-23T01:30:00.000Z",
+  "status": "pending",
+  "product": "TikTok @success_fuel_drive – Halo Solitaire Ring",
+  "caption": "",
+  "first_comment": "",
+  "media_json": "{\"query\": \"mutation P($i: CreatePostInput!) { createPost(input: $i) { ... on PostActionSuccess { post { id } } ... on MutationError { message } } }\", \"variables\": {\"i\": {\"channelId\": \"6afc449bece6dfde5ff68a39\", \"schedulingType\": \"automatic\", \"mode\": \"shareNow\", \"needsApproval\": false, \"text\": \"You don't need a reason to buy yourself the ring.\\n\\n✓ 18K gold plated sterling silver\\n✓ US sizes 6, 7 and 8\\n✓ Slim enough to stack\\n\\nHalo Solitaire Ring, about $31. Free tracked shipping to the US, UK, Canada, Australia & Europe.\\nShop: https://lumiva-jewelry.square.site/product/halo-solitaire-ring-18k-gold-plated-sterling-silver/KGYEFWX2RQCMKJLLV7P3YDLC?utm_source=tiktok&utm_medium=social&utm_campaign=tiktok_success_fuel&utm_content=n3\\n\\n#haloring #solitairering #goldring #stackingrings #promisering\", \"assets\": [{\"video\": {\"url\": \"https://raw.githubusercontent.com/danieljames12397-star/product-video-maker/main/assets/videos/dec26/v-n3.mp4\"}}], \"metadata\": {\"tiktok\": {\"isBrandOrganic\": true}}}}}"
+ },
+ {
+  "key": "success-duvet-tiktok",
+  "network": "threads",
+  "publish_at": "2026-12-24T01:30:00.000Z",
+  "status": "pending",
+  "product": "TikTok @success_fuel_drive – Dark Floral Duvet Cover Set",
+  "caption": "",
+  "first_comment": "",
+  "media_json": "{\"query\": \"mutation P($i: CreatePostInput!) { createPost(input: $i) { ... on PostActionSuccess { post { id } } ... on MutationError { message } } }\", \"variables\": {\"i\": {\"channelId\": \"6afc449bece6dfde5ff68a39\", \"schedulingType\": \"automatic\", \"mode\": \"shareNow\", \"needsApproval\": false, \"text\": \"For people who think white bedding is boring.\\n\\n✓ Navy peonies and ferns on black\\n✓ Duvet cover plus 2 pillowcases\\n✓ Hidden zipper and corner ties\\n\\nDark Floral Duvet Cover Set, $74.99 on Etsy. Search AlluredHomeCanvas.\\nShop: https://www.etsy.com/listing/4641609014/dark-floral-duvet-cover-set-queen-navy?utm_source=tiktok&utm_medium=social&utm_campaign=tiktok_success_fuel&utm_content=duvet\\n\\n#darkfloral #moodybedroom #duvetcover #beddingset #bedroominspo\", \"assets\": [{\"video\": {\"url\": \"https://raw.githubusercontent.com/danieljames12397-star/product-video-maker/main/assets/videos/dec26/v-duvet.mp4\"}}], \"metadata\": {\"tiktok\": {\"isBrandOrganic\": true}}}}}"
+ },
+ {
+  "key": "success-n4-tiktok",
+  "network": "threads",
+  "publish_at": "2026-12-25T01:30:00.000Z",
+  "status": "pending",
+  "product": "TikTok @success_fuel_drive – Maya Huggie Hoops",
+  "caption": "",
+  "first_comment": "",
+  "media_json": "{\"query\": \"mutation P($i: CreatePostInput!) { createPost(input: $i) { ... on PostActionSuccess { post { id } } ... on MutationError { message } } }\", \"variables\": {\"i\": {\"channelId\": \"6afc449bece6dfde5ff68a39\", \"schedulingType\": \"automatic\", \"mode\": \"shareNow\", \"needsApproval\": false, \"text\": \"Didn't get what you wanted? Get it yourself.\\n\\n✓ 18K gold plated\\n✓ Waterproof stainless steel\\n✓ Small enough for every day\\n\\nMaya Huggie Hoops, about $18. Free tracked shipping to the US, UK, Canada, Australia & Europe.\\nShop: https://lumiva-jewelry.square.site/product/maya-huggie-hoop-earrings-18k-gold-with-zircon-waterproof-stainless-steel/UI45W5SPDYUWT3B5EFEWITSN?utm_source=tiktok&utm_medium=social&utm_campaign=tiktok_success_fuel&utm_content=n4\\n\\n#huggiehoops #goldhoops #sparklyearrings #earringstack #everydayearrings\", \"assets\": [{\"video\": {\"url\": \"https://raw.githubusercontent.com/danieljames12397-star/product-video-maker/main/assets/videos/dec26/v-n4.mp4\"}}], \"metadata\": {\"tiktok\": {\"isBrandOrganic\": true}}}}}"
+ },
+ {
+  "key": "success-goal-tiktok",
+  "network": "threads",
+  "publish_at": "2026-12-26T01:30:00.000Z",
+  "status": "pending",
+  "product": "TikTok @success_fuel_drive – 2027 Goal & Habit Planner",
+  "caption": "",
+  "first_comment": "",
+  "media_json": "{\"query\": \"mutation P($i: CreatePostInput!) { createPost(input: $i) { ... on PostActionSuccess { post { id } } ... on MutationError { message } } }\", \"variables\": {\"i\": {\"channelId\": \"6afc449bece6dfde5ff68a39\", \"schedulingType\": \"automatic\", \"mode\": \"shareNow\", \"needsApproval\": false, \"text\": \"Make 2027 the year you finish what you start.\\n\\n✓ Yearly goals with progress built in\\n✓ Track 15 habits, every day\\n✓ Google Sheets, Excel and 15 printable pages\\n\\n2027 Goal & Habit Planner, $19 on Etsy. Search AlluredHomeCanvas.\\nShop: https://www.etsy.com/listing/4636086449/2027-goal-planner-habit-tracker?utm_source=tiktok&utm_medium=social&utm_campaign=tiktok_success_fuel&utm_content=goal\\n\\n#2027goals #habittracker #goalplanner #googlesheets #digitalplanner\", \"assets\": [{\"video\": {\"url\": \"https://raw.githubusercontent.com/danieljames12397-star/product-video-maker/main/assets/videos/dec26/v-goal.mp4\"}}], \"metadata\": {\"tiktok\": {\"isBrandOrganic\": true}}}}}"
+ },
+ {
+  "key": "success-n5-tiktok",
+  "network": "threads",
+  "publish_at": "2026-12-27T01:30:00.000Z",
+  "status": "pending",
+  "product": "TikTok @success_fuel_drive – North Star Signet Ring",
+  "caption": "",
+  "first_comment": "",
+  "media_json": "{\"query\": \"mutation P($i: CreatePostInput!) { createPost(input: $i) { ... on PostActionSuccess { post { id } } ... on MutationError { message } } }\", \"variables\": {\"i\": {\"channelId\": \"6afc449bece6dfde5ff68a39\", \"schedulingType\": \"automatic\", \"mode\": \"shareNow\", \"needsApproval\": false, \"text\": \"New year. New direction.\\n\\n✓ Adjustable. No ring size needed\\n✓ 18K gold plated\\n✓ Waterproof stainless steel\\n\\nNorth Star Signet Ring, about $15. Free tracked shipping to the US, UK, Canada, Australia & Europe.\\nShop: https://lumiva-jewelry.square.site/product/north-star-signet-ring-adjustable-hammered-gold-stainless-steel/IZNYOWT65XNTI3Z5RMJ4IK4N?utm_source=tiktok&utm_medium=social&utm_campaign=tiktok_success_fuel&utm_content=n5\\n\\n#signetring #goldring #starring #adjustablering #giftforher\", \"assets\": [{\"video\": {\"url\": \"https://raw.githubusercontent.com/danieljames12397-star/product-video-maker/main/assets/videos/dec26/v-n5.mp4\"}}], \"metadata\": {\"tiktok\": {\"isBrandOrganic\": true}}}}}"
+ },
+ {
+  "key": "success-workout-tiktok",
+  "network": "threads",
+  "publish_at": "2026-12-28T01:30:00.000Z",
+  "status": "pending",
+  "product": "TikTok @success_fuel_drive – Workout & Fitness Tracker",
+  "caption": "",
+  "first_comment": "",
+  "media_json": "{\"query\": \"mutation P($i: CreatePostInput!) { createPost(input: $i) { ... on PostActionSuccess { post { id } } ... on MutationError { message } } }\", \"variables\": {\"i\": {\"channelId\": \"6afc449bece6dfde5ff68a39\", \"schedulingType\": \"automatic\", \"mode\": \"shareNow\", \"needsApproval\": false, \"text\": \"Lifting for months, but can't tell if you're stronger?\\n\\n✓ Type your sets. It does the maths\\n✓ Automatic PR flags and charts\\n✓ Google Sheets, Excel and 15 printable pages\\n\\nWorkout & Fitness Tracker, $19 on Etsy. Search AlluredHomeCanvas.\\nShop: https://www.etsy.com/listing/4637609350/workout-tracker-fitness-planner?utm_source=tiktok&utm_medium=social&utm_campaign=tiktok_success_fuel&utm_content=workout\\n\\n#workouttracker #gymlog #strengthtraining #fitnessplanner #googlesheets\", \"assets\": [{\"video\": {\"url\": \"https://raw.githubusercontent.com/danieljames12397-star/product-video-maker/main/assets/videos/dec26/v-workout.mp4\"}}], \"metadata\": {\"tiktok\": {\"isBrandOrganic\": true}}}}}"
+ },
+ {
+  "key": "success-n6-tiktok",
+  "network": "threads",
+  "publish_at": "2026-12-29T01:30:00.000Z",
+  "status": "pending",
+  "product": "TikTok @success_fuel_drive – Gold Bow Stud Earrings",
+  "caption": "",
+  "first_comment": "",
+  "media_json": "{\"query\": \"mutation P($i: CreatePostInput!) { createPost(input: $i) { ... on PostActionSuccess { post { id } } ... on MutationError { message } } }\", \"variables\": {\"i\": {\"channelId\": \"6afc449bece6dfde5ff68a39\", \"schedulingType\": \"automatic\", \"mode\": \"shareNow\", \"needsApproval\": false, \"text\": \"One tiny bow. Whole outfit fixed.\\n\\n✓ 18K gold plated\\n✓ Waterproof stainless steel\\n✓ About 2 cm\\n\\nGold Bow Stud Earrings, about $15. Free tracked shipping to the US, UK, Canada, Australia & Europe.\\nShop: https://lumiva-jewelry.square.site/product/gold-bow-stud-earrings-glossy-18k-gold-waterproof-stainless-steel/3YNEEZC4LJTQ6ZSN6I35VICV?utm_source=tiktok&utm_medium=social&utm_campaign=tiktok_success_fuel&utm_content=n6\\n\\n#bowearrings #bowtrend #goldearrings #coquettestyle #giftforher\", \"assets\": [{\"video\": {\"url\": \"https://raw.githubusercontent.com/danieljames12397-star/product-video-maker/main/assets/videos/dec26/v-n6.mp4\"}}], \"metadata\": {\"tiktok\": {\"isBrandOrganic\": true}}}}}"
+ },
+ {
+  "key": "success-wedding-tiktok",
+  "network": "threads",
+  "publish_at": "2026-12-30T01:30:00.000Z",
+  "status": "pending",
+  "product": "TikTok @success_fuel_drive – The Wedding Planner Kit",
+  "caption": "",
+  "first_comment": "",
+  "media_json": "{\"query\": \"mutation P($i: CreatePostInput!) { createPost(input: $i) { ... on PostActionSuccess { post { id } } ... on MutationError { message } } }\", \"variables\": {\"i\": {\"channelId\": \"6afc449bece6dfde5ff68a39\", \"schedulingType\": \"automatic\", \"mode\": \"shareNow\", \"needsApproval\": false, \"text\": \"Just got engaged? Start here.\\n\\n✓ A budget that adds itself up\\n✓ Guest list, RSVPs and seating\\n✓ 57-task wedding checklist\\n\\nThe Wedding Planner Kit, $24 on Etsy. Search AlluredHomeCanvas.\\nShop: https://www.etsy.com/listing/4631294961/wedding-planner-spreadsheet-for-google?utm_source=tiktok&utm_medium=social&utm_campaign=tiktok_success_fuel&utm_content=wedding\\n\\n#weddingplanning #justengaged #weddingbudget #bridetobe2027 #weddingplanner\", \"assets\": [{\"video\": {\"url\": \"https://raw.githubusercontent.com/danieljames12397-star/product-video-maker/main/assets/videos/dec26/v-wedding.mp4\"}}], \"metadata\": {\"tiktok\": {\"isBrandOrganic\": true}}}}}"
+ },
+ {
+  "key": "success-n7-tiktok",
+  "network": "threads",
+  "publish_at": "2026-12-31T01:30:00.000Z",
+  "status": "pending",
+  "product": "TikTok @success_fuel_drive – Spiral Swirl Earrings",
+  "caption": "",
+  "first_comment": "",
+  "media_json": "{\"query\": \"mutation P($i: CreatePostInput!) { createPost(input: $i) { ... on PostActionSuccess { post { id } } ... on MutationError { message } } }\", \"variables\": {\"i\": {\"channelId\": \"6afc449bece6dfde5ff68a39\", \"schedulingType\": \"automatic\", \"mode\": \"shareNow\", \"needsApproval\": false, \"text\": \"2027: fewer earrings. Better ones.\\n\\n✓ 18K gold plated\\n✓ Waterproof stainless steel\\n✓ Earrings only, necklace not included\\n\\nSpiral Swirl Earrings, about $18. Free tracked shipping to the US, UK, Canada, Australia & Europe.\\nShop: https://lumiva-jewelry.square.site/product/spiral-swirl-earrings-sculptural-18k-gold-waterproof-stainless-steel/FK7LQHFRZKFA4Z4RXA52IBM7?utm_source=tiktok&utm_medium=social&utm_campaign=tiktok_success_fuel&utm_content=n7\\n\\n#statementearrings #goldearrings #sculpturaljewelry #minimalstyle #everydayearrings\", \"assets\": [{\"video\": {\"url\": \"https://raw.githubusercontent.com/danieljames12397-star/product-video-maker/main/assets/videos/dec26/v-n7.mp4\"}}], \"metadata\": {\"tiktok\": {\"isBrandOrganic\": true}}}}}"
+ },
+ {
+  "key": "success-meal-tiktok",
+  "network": "threads",
+  "publish_at": "2027-01-01T01:30:00.000Z",
+  "status": "pending",
+  "product": "TikTok @success_fuel_drive – Meal Planner & Grocery Budget",
+  "caption": "",
+  "first_comment": "",
+  "media_json": "{\"query\": \"mutation P($i: CreatePostInput!) { createPost(input: $i) { ... on PostActionSuccess { post { id } } ... on MutationError { message } } }\", \"variables\": {\"i\": {\"channelId\": \"6afc449bece6dfde5ff68a39\", \"schedulingType\": \"automatic\", \"mode\": \"shareNow\", \"needsApproval\": false, \"text\": \"What's for dinner? Decided. All week.\\n\\n✓ Plan the whole week in 10 minutes\\n✓ Your shopping list writes itself\\n✓ See where your food money goes\\n\\nMeal Planner & Grocery Budget, $19 on Etsy. Search AlluredHomeCanvas.\\nShop: https://www.etsy.com/listing/4631082899/meal-planner-spreadsheet-grocery-budget?utm_source=tiktok&utm_medium=social&utm_campaign=tiktok_success_fuel&utm_content=meal\\n\\n#mealplanner #grocerybudget #mealprep #budgetfriendly #googlesheets\", \"assets\": [{\"video\": {\"url\": \"https://raw.githubusercontent.com/danieljames12397-star/product-video-maker/main/assets/videos/dec26/v-meal.mp4\"}}], \"metadata\": {\"tiktok\": {\"isBrandOrganic\": true}}}}}"
+ },
+ {
+  "key": "success-n8-tiktok",
+  "network": "threads",
+  "publish_at": "2027-01-02T01:30:00.000Z",
+  "status": "pending",
+  "product": "TikTok @success_fuel_drive – Daisy Shell Collection",
+  "caption": "",
+  "first_comment": "",
+  "media_json": "{\"query\": \"mutation P($i: CreatePostInput!) { createPost(input: $i) { ... on PostActionSuccess { post { id } } ... on MutationError { message } } }\", \"variables\": {\"i\": {\"channelId\": \"6afc449bece6dfde5ff68a39\", \"schedulingType\": \"automatic\", \"mode\": \"shareNow\", \"needsApproval\": false, \"text\": \"January is grey. This isn't.\\n\\n✓ White shell daisies on gold\\n✓ Necklace, bracelet or earrings\\n✓ Or get the full set\\n\\nDaisy Shell Collection, about $15–37. Free tracked shipping to the US, UK, Canada, Australia & Europe.\\nShop: https://lumiva-jewelry.square.site/product/daisy-shell-collection-gold-layered-necklace-bracelet-earrings/ZK4PGHEX5QEWW42R5BD6SWSB?utm_source=tiktok&utm_medium=social&utm_campaign=tiktok_success_fuel&utm_content=n8\\n\\n#daisynecklace #shelljewelry #goldjewelry #summerjewelry #giftset\", \"assets\": [{\"video\": {\"url\": \"https://raw.githubusercontent.com/danieljames12397-star/product-video-maker/main/assets/videos/dec26/v-n8.mp4\"}}], \"metadata\": {\"tiktok\": {\"isBrandOrganic\": true}}}}}"
+ },
+ {
+  "key": "success-artdeco-tiktok",
+  "network": "threads",
+  "publish_at": "2027-01-03T01:30:00.000Z",
+  "status": "pending",
+  "product": "TikTok @success_fuel_drive – Navy & Gold Art Deco Wallpaper",
+  "caption": "",
+  "first_comment": "",
+  "media_json": "{\"query\": \"mutation P($i: CreatePostInput!) { createPost(input: $i) { ... on PostActionSuccess { post { id } } ... on MutationError { message } } }\", \"variables\": {\"i\": {\"channelId\": \"6afc449bece6dfde5ff68a39\", \"schedulingType\": \"automatic\", \"mode\": \"shareNow\", \"needsApproval\": false, \"text\": \"A boutique hotel room, without the hotel bill.\\n\\n✓ Peel, stick, done. No paint, no paste\\n✓ Comes off when you move\\n✓ Squeegee included for a smooth finish\\n\\nNavy & Gold Art Deco Wallpaper, from $19.99 on Etsy. Search AlluredHomeCanvas.\\nShop: https://www.etsy.com/listing/4640706246/art-deco-peel-and-stick-wallpaper-navy?utm_source=tiktok&utm_medium=social&utm_campaign=tiktok_success_fuel&utm_content=artdeco\\n\\n#artdecodecor #peelandstickwallpaper #moodybedroom #renterfriendly #navyandgold\", \"assets\": [{\"video\": {\"url\": \"https://raw.githubusercontent.com/danieljames12397-star/product-video-maker/main/assets/videos/dec26/v-artdeco.mp4\"}}], \"metadata\": {\"tiktok\": {\"isBrandOrganic\": true}}}}}"
+ },
+ {
+  "key": "success-peony-tiktok",
+  "network": "threads",
+  "publish_at": "2027-01-04T01:30:00.000Z",
+  "status": "pending",
+  "product": "TikTok @success_fuel_drive – Peony Floral Wallpaper",
+  "caption": "",
+  "first_comment": "",
+  "media_json": "{\"query\": \"mutation P($i: CreatePostInput!) { createPost(input: $i) { ... on PostActionSuccess { post { id } } ... on MutationError { message } } }\", \"variables\": {\"i\": {\"channelId\": \"6afc449bece6dfde5ff68a39\", \"schedulingType\": \"automatic\", \"mode\": \"shareNow\", \"needsApproval\": false, \"text\": \"You can't paint it. You can do this.\\n\\n✓ Peel, stick, done. No paint, no paste\\n✓ Comes off when you move\\n✓ Squeegee included for a smooth finish\\n\\nPeony Floral Wallpaper, from $19.99 on Etsy. Search AlluredHomeCanvas.\\nShop: https://www.etsy.com/listing/4575030065/vintage-botanical-peel-and-stick?utm_source=tiktok&utm_medium=social&utm_campaign=tiktok_success_fuel&utm_content=peony\\n\\n#peelandstickwallpaper #peonywallpaper #renterfriendly #accentwall #cottagecoredecor\", \"assets\": [{\"video\": {\"url\": \"https://raw.githubusercontent.com/danieljames12397-star/product-video-maker/main/assets/videos/dec26/v-peony.mp4\"}}], \"metadata\": {\"tiktok\": {\"isBrandOrganic\": true}}}}}"
+ },
+ {
+  "key": "success-p20-tiktok",
+  "network": "threads",
+  "publish_at": "2027-01-05T01:30:00.000Z",
+  "status": "pending",
+  "product": "TikTok @success_fuel_drive – Heart Photo Locket Necklace",
+  "caption": "",
+  "first_comment": "",
+  "media_json": "{\"query\": \"mutation P($i: CreatePostInput!) { createPost(input: $i) { ... on PostActionSuccess { post { id } } ... on MutationError { message } } }\", \"variables\": {\"i\": {\"channelId\": \"6afc449bece6dfde5ff68a39\", \"schedulingType\": \"automatic\", \"mode\": \"shareNow\", \"needsApproval\": false, \"text\": \"It opens. And it holds two tiny photos.\\n\\n✓ Pick one of three heart styles\\n✓ Waterproof stainless steel\\n✓ A gift they will actually keep\\n\\nHeart Photo Locket Necklace, about $18. Free tracked shipping to the US, UK, Canada, Australia & Europe.\\nShop: https://lumiva-jewelry.square.site/product/heart-photo-locket-necklace-gold-toggle-clasp-waterproof-stainless-steel/2EFPX3PWPXBWQJ7SG7YBTHME?utm_source=tiktok&utm_medium=social&utm_campaign=tiktok_success_fuel&utm_content=p20\\n\\n#locketnecklace #valentinesgift #giftforher #heartnecklace #goldjewelry\", \"assets\": [{\"video\": {\"url\": \"https://raw.githubusercontent.com/danieljames12397-star/product-video-maker/main/assets/videos/dec26/v-p20.mp4\"}}], \"metadata\": {\"tiktok\": {\"isBrandOrganic\": true}}}}}"
+ },
+ {
+  "key": "success-p21-tiktok",
+  "network": "threads",
+  "publish_at": "2027-01-06T01:30:00.000Z",
+  "status": "pending",
+  "product": "TikTok @success_fuel_drive – Magnetic Couples Bracelets",
+  "caption": "",
+  "first_comment": "",
+  "media_json": "{\"query\": \"mutation P($i: CreatePostInput!) { createPost(input: $i) { ... on PostActionSuccess { post { id } } ... on MutationError { message } } }\", \"variables\": {\"i\": {\"channelId\": \"6afc449bece6dfde5ff68a39\", \"schedulingType\": \"automatic\", \"mode\": \"shareNow\", \"needsApproval\": false, \"text\": \"Hold hands and the hearts click together.\\n\\n✓ Set of 2 bracelets\\n✓ One for you, one for them\\n✓ Magnetic half-hearts\\n\\nMagnetic Couples Bracelets, about $18. Free tracked shipping to the US, UK, Canada, Australia & Europe.\\nShop: https://lumiva-jewelry.square.site/product/magnetic-couples-bracelets-set-of-2-heart-charm-chains-stainless-steel/7PGMILNUVB62WWEFZZK7XABH?utm_source=tiktok&utm_medium=social&utm_campaign=tiktok_success_fuel&utm_content=p21\\n\\n#couplesbracelets #matchingbracelets #valentinesday #longdistancerelationship #giftforhim\", \"assets\": [{\"video\": {\"url\": \"https://raw.githubusercontent.com/danieljames12397-star/product-video-maker/main/assets/videos/dec26/v-p21.mp4\"}}], \"metadata\": {\"tiktok\": {\"isBrandOrganic\": true}}}}}"
+ },
+ {
+  "key": "success-p22-tiktok",
+  "network": "threads",
+  "publish_at": "2027-01-07T01:30:00.000Z",
+  "status": "pending",
+  "product": "TikTok @success_fuel_drive – Birthstone Necklace",
+  "caption": "",
+  "first_comment": "",
+  "media_json": "{\"query\": \"mutation P($i: CreatePostInput!) { createPost(input: $i) { ... on PostActionSuccess { post { id } } ... on MutationError { message } } }\", \"variables\": {\"i\": {\"channelId\": \"6afc449bece6dfde5ff68a39\", \"schedulingType\": \"automatic\", \"mode\": \"shareNow\", \"needsApproval\": false, \"text\": \"Her month. Her colour. Her necklace.\\n\\n✓ All 12 birthstone colours\\n✓ Waterproof stainless steel\\n✓ Adjustable chain\\n\\nBirthstone Necklace, about $15. Free tracked shipping to the US, UK, Canada, Australia & Europe.\\nShop: https://lumiva-jewelry.square.site/product/birthstone-necklace-dainty-baguette-crystal-gold-tone-stainless-steel/NVRTUCX7BQVO754S733FFSJ3?utm_source=tiktok&utm_medium=social&utm_campaign=tiktok_success_fuel&utm_content=p22\\n\\n#birthstonenecklace #personalizedgift #giftforher #daintynecklace #goldnecklace\", \"assets\": [{\"video\": {\"url\": \"https://raw.githubusercontent.com/danieljames12397-star/product-video-maker/main/assets/videos/dec26/v-p22.mp4\"}}], \"metadata\": {\"tiktok\": {\"isBrandOrganic\": true}}}}}"
+ },
+ {
+  "key": "success-p23-tiktok",
+  "network": "threads",
+  "publish_at": "2027-01-08T01:30:00.000Z",
+  "status": "pending",
+  "product": "TikTok @success_fuel_drive – Baguette Tennis Bracelet",
+  "caption": "",
+  "first_comment": "",
+  "media_json": "{\"query\": \"mutation P($i: CreatePostInput!) { createPost(input: $i) { ... on PostActionSuccess { post { id } } ... on MutationError { message } } }\", \"variables\": {\"i\": {\"channelId\": \"6afc449bece6dfde5ff68a39\", \"schedulingType\": \"automatic\", \"mode\": \"shareNow\", \"needsApproval\": false, \"text\": \"Date night on your wrist.\\n\\n✓ A full row of baguette crystals\\n✓ Choose dainty or bold stones\\n✓ Secure box clasp\\n\\nBaguette Tennis Bracelet, about $31–34. Free tracked shipping to the US, UK, Canada, Australia & Europe.\\nShop: https://lumiva-jewelry.square.site/product/tennis-bracelet-baguette-crystal-silver-tone-stainless-steel/LRLOJH2X6GBOGPXYKV7VIFQH?utm_source=tiktok&utm_medium=social&utm_campaign=tiktok_success_fuel&utm_content=p23\\n\\n#tennisbracelet #valentinesgift #sparkle #giftforher #braceletstack\", \"assets\": [{\"video\": {\"url\": \"https://raw.githubusercontent.com/danieljames12397-star/product-video-maker/main/assets/videos/dec26/v-p23.mp4\"}}], \"metadata\": {\"tiktok\": {\"isBrandOrganic\": true}}}}}"
+ }
+]
