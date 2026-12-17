@@ -1,4 +1,4 @@
-import cv2,numpy as np,subprocess,sys,os,random,wave,glob
+import cv2,numpy as np,subprocess,sys,os,glob
 from PIL import Image,ImageDraw,ImageFont
 cv2.setNumThreads(2)
 G='/usr/share/fonts/truetype/google-fonts/'
@@ -64,53 +64,23 @@ def endcard(path,fix,name,sub,price,brand,where):
     f=F(DM,38,600); w=d.textlength(where,font=f)/2+50
     d.rounded_rectangle((W/2-w,y,W/2+w,y+88),44,fill=DK); d.text((W/2,y+44),where,font=f,fill='white',anchor='mm')
     return np.array(c)[:,:,::-1].copy()
-def music(out,seed,bpm,beats):
-    r=random.Random(seed); R=np.random.default_rng(seed); sr=44100; b=60/bpm; N=int(sr*(beats*b)); M=np.zeros((N+sr*2,2))
-    hz=lambda m:440*2**((m-69)/12)
-    def put(x,t,g,p=0):
-        i=int(t*sr); e=min(i+len(x),len(M)); 
-        if e>i: M[i:e,0]+=x[:e-i]*g*(1-max(p,0)); M[i:e,1]+=x[:e-i]*g*(1+min(p,0))
-    def T(l): return np.arange(int(l*sr))/sr
-    t=T(.32); kick=np.sin(2*np.pi*(48*t+ 34*(1-np.exp(-t*32))/10))*np.exp(-t*11)
-    t=T(.16); nz=R.standard_normal(len(t)); clap=np.diff(nz,prepend=0)*.5*np.exp(-t*26)
-    t=T(.05); hat=np.diff(np.diff(R.standard_normal(len(t)),prepend=0),prepend=0)*.25*np.exp(-t*90)
-    def ep(m,l):
-        t=T(l);f=hz(m); return (np.sin(2*np.pi*f*t+1.1*np.exp(-t*5)*np.sin(2*np.pi*2*f*t))+.25*np.sin(2*np.pi*f*1.004*t))*np.exp(-t*1.9)*np.minimum(t/.006,1)*np.minimum((l-t)/.05,1)
-    def bs(m,l):
-        t=T(l);f=hz(m); return np.tanh(1.5*np.sin(2*np.pi*f*t))*np.exp(-t*2.2)*np.minimum(t/.008,1)*np.minimum((l-t)/.04,1)
-    prog=r.choice([[(0,4,7,11),(-3,0,4,7),(5,9,12,16),(7,11,14,17)],[(-3,0,4,7),(5,9,12,16),(0,4,7,11),(7,11,14,17)],[(5,9,12,16),(7,11,14,17),(4,7,11,14),(-3,0,4,7)]])
-    key=60+r.choice([-5,-3,-1,0,2,3]); mel=[r.choice([0,1,2,3,None]) for _ in range(8)]; stab=r.choice([(0,1.5,2.5),(0,.75,2),(0,1,2.5)])
-    for k in range(beats):
-        c=prog[(k//4)%4]; bar=k%4
-        put(kick,k*b,.85)
-        if bar%2==1: put(clap,k*b,.34,.1)
-        for h in (.5,)+((.25,.75) if k>=4 else ()): put(hat,(k+h)*b,.30 if h==.5 else .15,-.25)
-        if bar==0:
-            for s in stab:
-                for i,n in enumerate(c): put(ep(key+n,b*1.4),(k+s)*b+i*.006,.12,(i-1.5)*.25)
-        for q in (0,.75) if bar%2==0 else (.5,): put(bs(key+c[0]-24,b*.6),(k+q)*b,.36)
-        for j in (0,1):
-            m=mel[(k*2+j)%8]
-            if m is not None and 4<=k: put(ep(key+c[m]+12,b*.9),(k+j*.5)*b,.085,.3 if j else -.3)
-    M=M[:N]; M=np.tanh(M*1.1); M/=np.abs(M).max()/.82
-    fd=np.minimum(1,(N-np.arange(N))/(sr*.9)); M*=fd[:,None]
-    w=wave.open(out,'w');w.setnchannels(2);w.setsampwidth(2);w.setframerate(sr);w.writeframes((M*32767).astype('<i2').tobytes());w.close()
-def make(out,brand,hook,bul,photos,name,sub,price,where,seed):
-    bpm=[100,104,96,108][seed%4]; b=60/bpm; beats=20; tot=int(beats*b*FPS)
+def make(out,brand,hook,bul,photos,name,sub,price,where,track,start,bpm):
+    """track: audio file, start: second to begin at, bpm: its tempo (cuts land on the beat)"""
+    sc=min((m*60/bpm for m in (1,2,3,4)),key=lambda x:abs(x-1.35)); T=sc*10; tot=int(T*FPS)
     P=[photo(*p) if isinstance(p,tuple) else photo(p) for p in photos]; assert len(P)==8,len(P)
-    e0=photos[0] if not isinstance(photos[0],tuple) else photos[0]
+    e0=photos[0]
     E=endcard(e0 if isinstance(e0,str) else e0[0],None if isinstance(e0,str) else (e0[1] if len(e0)>1 else None),name,sub,price,brand,where)
     HD=[header(hook,brand,'hook')]+[header(x,brand,'b') for x in bul]
-    wav=out[:-4]+'.wav'; music(wav,seed,bpm,beats)
-    ff=subprocess.Popen(['ffmpeg','-y','-v','error','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-i',wav,'-vf','scale=out_color_matrix=bt709:out_range=tv','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-c:v','libx264','-preset','veryfast','-crf','21','-pix_fmt','yuv420p','-c:a','aac','-b:a','160k','-shortest','-movflags','+faststart',out],stdin=subprocess.PIPE)
+    af=f'aresample=44100,loudnorm=I=-15:TP=-1.5:LRA=11,afade=t=in:d=0.12,afade=t=out:st={T-1.4:.3f}:d=1.4'
+    ff=subprocess.Popen(['ffmpeg','-y','-v','error','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-ss',f'{start:.3f}','-t',f'{T:.3f}','-i',track,'-map','0:v','-map','1:a','-af',af,'-ar','44100','-ac','2','-vf','scale=out_color_matrix=bt709:out_range=tv','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-c:v','libx264','-preset','veryfast','-crf','21','-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-shortest','-movflags','+faststart',out],stdin=subprocess.PIPE)
     fr=np.empty((H,W,3),np.uint8)
     for n in range(tot):
-        beat=n/FPS/b; k=int(beat/2)
+        q=n/FPS/sc; k=int(q)
         if k>=8:
-            x=min(1,(beat-16)/.5); ff.stdin.write((E if x>=1 else cv2.addWeighted(E,x,fr,1-x,0)).tobytes()); continue
-        u=(beat/2)%1; p=P[k]; z=(1.12-.10*u) if k%2 else (1.02+.10*u)  # zoom relative to panel
+            x=min(1,(q-8)/.25); ff.stdin.write((E if x>=1 else cv2.addWeighted(E,x,fr,1-x,0)).tobytes()); continue
+        u=q%1; p=P[k]; z=(1.12-.10*u) if k%2 else (1.02+.10*u)
         s=z/1.12; M=np.float32([[s,0,(W-W*z)/2],[0,s,(PH-PH*z)/2]])
         fr[TOP:]=cv2.warpAffine(p,M,(W,PH),flags=cv2.INTER_LINEAR)
         fr[:TOP]=HD[0 if k<2 else 1+(k-2)//2]
         ff.stdin.write(fr.tobytes())
-    ff.stdin.close(); assert ff.wait()==0; os.remove(wav)
+    ff.stdin.close(); assert ff.wait()==0; return T
