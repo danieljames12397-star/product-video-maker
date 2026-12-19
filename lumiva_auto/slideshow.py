@@ -1,5 +1,6 @@
 """Turn a 10-slide square carousel into a vertical TikTok video with CC0 music.
 python3 lumiva_auto/slideshow.py <slides_dir> <out.mp4> [track_index]
+python3 lumiva_auto/slideshow.py --files <out.mp4> <track_index> <img1> <img2> ...   (any square slides, e.g. Etsy assets/squares/<id>/1..9.jpg + assets/endcards/<id>.jpg)
 Used because TikTok sometimes rejects public PHOTO posts; video posts keep working.
 """
 import subprocess, sys, glob, os
@@ -10,7 +11,11 @@ D, X = 2.6, 0.4  # seconds per slide, crossfade
 
 
 def make(src, out, ti=0):
-    fs = sorted(glob.glob(f'{src}/carousel_*.jpg'))[:10]
+    make_files(sorted(glob.glob(f'{src}/carousel_*.jpg'))[:10], out, ti)
+
+
+def make_files(fs, out, ti=0):
+    fs = list(fs)[:10]
     assert len(fs) >= 3, 'need slides'
     n = len(fs); total = n * D - (n - 1) * X
     args = ['ffmpeg', '-y', '-loglevel', 'error']
@@ -32,4 +37,6 @@ def make(src, out, ti=0):
 
 
 if __name__ == '__main__':
+    if sys.argv[1] == '--files':
+        make_files(sys.argv[4:], sys.argv[2], int(sys.argv[3])); sys.exit()
     make(sys.argv[1], sys.argv[2], int(sys.argv[3]) if len(sys.argv) > 3 else 0)
