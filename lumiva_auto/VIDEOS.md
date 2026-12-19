@@ -32,6 +32,13 @@ Owner: Promise. Decided 2026-12-19: CJ supplier videos are downloaded AUTOMATICA
    - Spread: at most one clip video per day, never on a day that product already has a post on that account (check the Post Queue), starting from the first free day within the next 3 days.
 5. Verify the records saved (read back), add the source files to videos_done.json with the date and output video, commit and push.
 
+## Captions on every video (owner's rule 2026-12-19)
+Every clip video gets TikTok-style word-by-word captions (white text, dark outline, the word being spoken in gold), placed in the lower middle. Set `words` (and `words_offset`) in the clipvideo job:
+- **AI voiceover:** `python3 lumiva_auto/align.py assets/voice/<key>.mp3 "<the exact script>" assets/voice/<key>.words.json` (offline; script tags like [excited] are dropped), then `"words": "assets/voice/<key>.words.json"`, offset 0.4 (default when `voiceover` is set).
+- **Real person talking (`keep_audio`):** extract the edited speech (`ffmpeg -i <out.mp4> -vn -ac 1 /tmp/s.wav`) and run `python3 lumiva_auto/align.py /tmp/s.wav "" <words.json> --whisper` (needs faster-whisper and huggingface.co), set `words_offset: 0`, and render again. If whisper can't run, post it without word captions and say so in the report.
+- Check 3 frames: captions readable, not over the hook box or end card, words match the voice.
+- Music-only videos (no voice) get no word captions; the hook and end card carry the text.
+
 ## Voice and versions (owner's decision 2026-12-19)
 - **Clip has a real person talking** (speech you can hear): keep it (`keep_audio: true`). **Never add an AI voiceover on top.**
 - **No voice in the clips** (muted, music only, or near-silent: about -40 dB or quieter on the talking parts): add an **AI voiceover** that matches the scenes:

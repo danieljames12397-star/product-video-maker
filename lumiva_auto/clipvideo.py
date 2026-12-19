@@ -10,6 +10,8 @@ job.json = {
   "crop": {"/path/clip1.mp4": [x, y, w, h]},   # optional: crop away supplier logos/text (pixels of the source)
   "track": 0,
   "voiceover": "path/to/voice.mp3",           # optional AI voiceover (only for clips with NO voice); music is lowered under it
+  "words": "assets/voice/<key>.words.json",    # captions: [[word, start_s, end_s], ...] (ElevenLabs word timings, or a transcript of the clips' own speech)
+  "words_offset": 0.4,                         # seconds to shift the words (0.4 = the voiceover delay; 0 for keep_audio speech)
   "keep_audio": false                          # true = keep the clips' own sound (someone talking) with the music quiet underneath
 }
 Before using keep_audio, check the clips really contain speech (listen/transcribe); many CJ clips are muted or have only music.
@@ -51,6 +53,34 @@ def overlay_end(name, price, path):
     im.save(path)
 
 
+def caption_pngs(words, offset, total, tmp):
+    """TikTok-style captions: 1-3 words at a time, the word being spoken in gold. Returns [(png, start, end)]."""
+    import re
+    ws = [(re.sub(r'\[[^\]]*\]', '', w).strip(), float(a) + offset, float(b) + offset) for w, a, b in words]
+    ws = [w for w in ws if w[0] and w[1] < total]
+    chunks, cur = [], []
+    for w in ws:
+        cur.append(w)
+        if len(cur) == 3 or w[0][-1] in '.,!?…' or len(' '.join(x[0] for x in cur)) > 18:
+            chunks.append(cur); cur = []
+    if cur: chunks.append(cur)
+    out = []; f = F(DM, 74, 800)
+    for ci, ch in enumerate(chunks):
+        nxt = chunks[ci + 1][0][1] if ci + 1 < len(chunks) else min(ch[-1][2] + 0.6, total)
+        for wi, (w, a, b) in enumerate(ch):
+            im = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+            texts = [x[0] for x in ch]; widths = [d.textlength(t, font=f) for t in texts]; sp = d.textlength(' ', font=f) * 1.7
+            x = (W - (sum(widths) + sp * (len(texts) - 1))) / 2; y = 1190
+            for k, t in enumerate(texts):
+                col = (240, 196, 110) if k == wi else (255, 255, 255)
+                d.text((x, y), t, font=f, fill=col, stroke_width=7, stroke_fill=(20, 14, 10))
+                x += widths[k] + sp
+            pth = f'{tmp}/cap_{ci}_{wi}.png'; im.save(pth)
+            end = ch[wi + 1][1] if wi + 1 < len(ch) else nxt
+            out.append((pth, a, max(end, a + 0.12)))
+    return out
+
+
 def main(job):
     j = json.load(open(job)); segs = j['segments']; crop = j.get('crop', {})
     total = sum(float(s[2]) for s in segs)
@@ -69,7 +99,21 @@ def main(job):
     tr, st = TRACKS[j.get('track', 0) % len(TRACKS)]
     args += ['-i', f'{tmp}/top.png', '-i', f'{tmp}/end.png', '-ss', str(st), '-t', f'{total:.2f}', '-i', f'{REPO}/assets/music/{tr}']
     e0 = max(total - 4.5, 3.2)
-    fc.append(f'[cat][{n}:v]overlay=0:0:enable=\'lt(t,3)\'[t1];[t1][{n+1}:v]overlay=0:0:enable=\'gte(t,{e0:.2f})\'[vout]')
+    caps = []
+    if j.get('words'):
+        wsrc = j['words']
+        if isinstance(wsrc, str):
+            wsrc = json.load(open(wsrc if wsrc.startswith('/') else f'{REPO}/{wsrc}'))
+        caps = caption_pngs(wsrc, float(j.get('words_offset', 0.4 if j.get('voiceover') else 0)), total, tmp)
+    last = 'vbase'
+    fc.append(f'[cat][{n}:v]overlay=0:0:enable=\'lt(t,3)\'[t1];[t1][{n+1}:v]overlay=0:0:enable=\'gte(t,{e0:.2f})\'[{last}]')
+    extra_inputs = []
+    base_idx = n + 3 + (1 if j.get('voiceover') else 0)
+    for k, (pth, a, b) in enumerate(caps):
+        extra_inputs += ['-i', pth]
+        nm = f'c{k}'
+        fc.append(f'[{last}][{base_idx + k}:v]overlay=0:0:enable=\'between(t,{a:.2f},{b:.2f})\'[{nm}]'); last = nm
+    fc.append(f'[{last}]null[vout]')
     if j.get('voiceover'):
         args_vo = j['voiceover']
         fc.append(f'[{n+3}:a]adelay=400|400,aresample=44100,aformat=channel_layouts=stereo,loudnorm=I=-15:TP=-1.5,apad[vo]')
@@ -93,6 +137,7 @@ def main(job):
     os.makedirs(os.path.dirname(out), exist_ok=True)
     if j.get('voiceover'):
         args += ['-i', j['voiceover'] if j['voiceover'].startswith('/') else f'{REPO}/{j["voiceover"]}']
+    args += extra_inputs
     args += ['-filter_complex', ';'.join(fc), '-map', '[vout]', '-map', '[aud]', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '21',
              '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', '-t', f'{total:.2f}', out]
     subprocess.run(args, check=True); print('OK', out, f'{total:.1f}s')
