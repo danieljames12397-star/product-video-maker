@@ -1,0 +1,127 @@
+{
+ "threads": {
+  "query": "mutation P($i: CreatePostInput!) { createPost(input: $i) { ... on PostActionSuccess { post { id } } ... on MutationError { message } } }",
+  "variables": {
+   "i": {
+    "channelId": "6af010d662b70b94b0ba28ff",
+    "schedulingType": "automatic",
+    "mode": "shareNow",
+    "text": "Keep your person close to your heart 💛\n\nA gold heart locket that opens to hold two tiny photos – the Valentine's gift that actually means something.\n\n$19 · free tracked shipping\nShop it here 👉 https://lumiva-jewelry.square.site/product/heart-photo-locket-necklace-gold-toggle-clasp-waterproof-stainless-steel/2EFPX3PWPXBWQJ7SG7YBTHME?utm_source=threads&utm_medium=social&utm_campaign=lumiva_valentines&utm_content=p20",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/danieljames12397-star/product-video-maker/main/assets/lumiva/p20/carousel_01.jpg"
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/danieljames12397-star/product-video-maker/main/assets/lumiva/p20/carousel_02.jpg"
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/danieljames12397-star/product-video-maker/main/assets/lumiva/p20/carousel_03.jpg"
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/danieljames12397-star/product-video-maker/main/assets/lumiva/p20/carousel_04.jpg"
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/danieljames12397-star/product-video-maker/main/assets/lumiva/p20/carousel_05.jpg"
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/danieljames12397-star/product-video-maker/main/assets/lumiva/p20/carousel_06.jpg"
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/danieljames12397-star/product-video-maker/main/assets/lumiva/p20/carousel_07.jpg"
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/danieljames12397-star/product-video-maker/main/assets/lumiva/p20/carousel_08.jpg"
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/danieljames12397-star/product-video-maker/main/assets/lumiva/p20/carousel_09.jpg"
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/danieljames12397-star/product-video-maker/main/assets/lumiva/p20/carousel_10.jpg"
+      }
+     }
+    ]
+   }
+  }
+ },
+ "tiktok": {
+  "content": "Keep your person close to your heart 💛\n\nA gold heart locket that opens to hold two tiny photos – the Valentine's gift that actually means something.\n\n✓ Holds 2 small photos\n✓ Engraved, Filigree or Quilted heart\n✓ Waterproof stainless steel – no green skin\n\n$19 · Free tracked shipping to the US, UK, Canada, Australia & Europe ✨\n\nShop: https://lumiva-jewelry.square.site/product/heart-photo-locket-necklace-gold-toggle-clasp-waterproof-stainless-steel/2EFPX3PWPXBWQJ7SG7YBTHME?utm_source=tiktok&utm_medium=social&utm_campaign=lumiva_valentines&utm_content=p20\n\n#locketnecklace #valentinesgift #giftforher #heartnecklace #goldjewelry",
+  "mediaItems": [
+   {
+    "type": "image",
+    "url": "https://raw.githubusercontent.com/danieljames12397-star/product-video-maker/main/assets/lumiva/p20/carousel_01.jpg"
+   },
+   {
+    "type": "image",
+    "url": "https://raw.githubusercontent.com/danieljames12397-star/product-video-maker/main/assets/lumiva/p20/carousel_02.jpg"
+   },
+   {
+    "type": "image",
+    "url": "https://raw.githubusercontent.com/danieljames12397-star/product-video-maker/main/assets/lumiva/p20/carousel_03.jpg"
+   },
+   {
+    "type": "image",
+    "url": "https://raw.githubusercontent.com/danieljames12397-star/product-video-maker/main/assets/lumiva/p20/carousel_04.jpg"
+   },
+   {
+    "type": "image",
+    "url": "https://raw.githubusercontent.com/danieljames12397-star/product-video-maker/main/assets/lumiva/p20/carousel_05.jpg"
+   },
+   {
+    "type": "image",
+    "url": "https://raw.githubusercontent.com/danieljames12397-star/product-video-maker/main/assets/lumiva/p20/carousel_06.jpg"
+   },
+   {
+    "type": "image",
+    "url": "https://raw.githubusercontent.com/danieljames12397-star/product-video-maker/main/assets/lumiva/p20/carousel_07.jpg"
+   },
+   {
+    "type": "image",
+    "url": "https://raw.githubusercontent.com/danieljames12397-star/product-video-maker/main/assets/lumiva/p20/carousel_08.jpg"
+   },
+   {
+    "type": "image",
+    "url": "https://raw.githubusercontent.com/danieljames12397-star/product-video-maker/main/assets/lumiva/p20/carousel_09.jpg"
+   },
+   {
+    "type": "image",
+    "url": "https://raw.githubusercontent.com/danieljames12397-star/product-video-maker/main/assets/lumiva/p20/carousel_10.jpg"
+   }
+  ],
+  "platforms": [
+   {
+    "platform": "tiktok",
+    "accountId": "6af02036edbf0fab4ff9dd42"
+   }
+  ],
+  "scheduledFor": "2027-01-15T01:00:00.000Z",
+  "tiktokSettings": {
+   "privacyLevel": "PUBLIC_TO_EVERYONE",
+   "allowComment": true,
+   "contentPreviewConfirmed": true,
+   "expressConsentGiven": true,
+   "commercialContentType": "none",
+   "autoAddMusic": true,
+   "photoCoverIndex": 0,
+   "description": "Keep your person close to your heart 💛\n\nA gold heart locket that opens to hold two tiny photos – the Valentine's gift that actually means something.\n\n✓ Holds 2 small photos\n✓ Engraved, Filigree or Quilted heart\n✓ Waterproof stainless steel – no green skin\n\n$19 · Free tracked shipping to the US, UK, Canada, Australia & Europe ✨\n\nShop: https://lumiva-jewelry.square.site/product/heart-photo-locket-necklace-gold-toggle-clasp-waterproof-stainless-steel/2EFPX3PWPXBWQJ7SG7YBTHME?utm_source=tiktok&utm_medium=social&utm_campaign=lumiva_valentines&utm_content=p20\n\n#locketnecklace #valentinesgift #giftforher #heartnecklace #goldjewelry"
+  }
+ }
+}
