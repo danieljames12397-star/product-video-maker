@@ -60,7 +60,7 @@ def main(job):
         fc.append(f'[{i}:v]{cf}fps={FPS},setsar=1,split[a{i}][b{i}];'
                   f'[a{i}]scale=270:480:force_original_aspect_ratio=increase,crop=270:480,boxblur=10,scale={W}:{H}[bg{i}];'
                   f'[b{i}]scale={W}:{H}:force_original_aspect_ratio=decrease[fg{i}];'
-                  f'[bg{i}][fg{i}]overlay=(W-w)/2:(H-h)/2,format=yuv420p,trim=duration={ln},setpts=PTS-STARTPTS[v{i}]')
+                  f'[bg{i}][fg{i}]overlay=(W-w)/2:(H-h)/2,format=yuv420p,setsar=1,trim=duration={ln},setpts=PTS-STARTPTS[v{i}]')
     n = len(segs)
     fc.append(''.join(f'[v{i}]' for i in range(n)) + f'concat=n={n}:v=1:a=0[cat]')
     tr, st = TRACKS[j.get('track', 0) % len(TRACKS)]
