@@ -1,0 +1,79 @@
+"""Edit supplier (CJ) clips into a Lumiva vertical video (1080x1920, ~15-25 s) with CC0 music.
+
+python3 lumiva_auto/clipvideo.py job.json
+job.json = {
+  "out": "assets/videos/lumiva/<key>.mp4",
+  "p": "09",                                   # product number (catalog.json)
+  "hook": "Miss summer? Wear it.",            # shown over the first 3 s
+  "name": "Starfish Earrings", "price": "About $18",
+  "segments": [["/path/clip1.mp4", 2.0, 4.0], ["/path/clip2.mp4", 0.5, 3.5]],   # [file, start s, length s]
+  "crop": {"/path/clip1.mp4": [x, y, w, h]},   # optional: crop away supplier logos/text (pixels of the source)
+  "track": 0
+}
+Rules: total 12-25 s; each segment 2-5 s; never keep frames with supplier logos, watermarks, Chinese text or other shops' names (crop or skip).
+"""
+import json, os, subprocess, sys, tempfile
+from PIL import Image, ImageDraw
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from design import F, LO, DM, bal, CR, DK, GD, WH, REPO
+from slideshow import TRACKS
+
+W, H, FPS = 1080, 1920, 30
+
+
+def overlay_top(hook, path):
+    im = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im); s = 76
+    while True:
+        f = F(LO, s, 600); ls = bal(d, hook, f, 900)
+        if len(ls) <= 3: break
+        s -= 2
+    lh = int(s * 1.18); bh = 70 + lh * len(ls)
+    d.rounded_rectangle((60, 150, W - 60, 150 + bh), 36, fill=(28, 20, 16, 215)); y = 185
+    for l in ls:
+        d.text((W // 2, y), l, font=f, fill=WH, anchor='ma'); y += lh
+    d.text((W // 2, 150 + bh + 26), 'L U M I V A', font=F(DM, 30, 600), fill=(255, 255, 255, 230), anchor='ma')
+    im.save(path)
+
+
+def overlay_end(name, price, path):
+    im = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    d.rounded_rectangle((60, 1380, W - 60, 1800), 36, fill=(246, 239, 229, 240))
+    d.rectangle((480, 1420, 600, 1426), fill=GD); s = 64
+    while len(bal(d, name, F(LO, s, 600), 880)) > 2: s -= 2
+    y = 1450
+    for l in bal(d, name, F(LO, s, 600), 880):
+        d.text((W // 2, y), l, font=F(LO, s, 600), fill=DK, anchor='ma'); y += int(s * 1.15)
+    d.text((W // 2, y + 14), f'{price} · Free tracked shipping', font=F(DM, 40, 700), fill=DK, anchor='ma')
+    d.text((W // 2, y + 74), 'Shop: link in bio / caption', font=F(DM, 32, 400), fill=DK, anchor='ma')
+    im.save(path)
+
+
+def main(job):
+    j = json.load(open(job)); segs = j['segments']; crop = j.get('crop', {})
+    total = sum(float(s[2]) for s in segs)
+    if not 8 <= total <= 30: sys.exit(f'total {total}s: keep it between 12 and 25 s')
+    tmp = tempfile.mkdtemp(); overlay_top(j['hook'], f'{tmp}/top.png'); overlay_end(j['name'], j['price'], f'{tmp}/end.png')
+    args = ['ffmpeg', '-y', '-loglevel', 'error']; fc = []
+    for i, (f, st, ln) in enumerate(segs):
+        args += ['-ss', str(st), '-t', str(ln), '-i', f]
+        c = crop.get(f); cf = f'crop={c[2]}:{c[3]}:{c[0]}:{c[1]},' if c else ''
+        fc.append(f'[{i}:v]{cf}fps={FPS},setsar=1,split[a{i}][b{i}];'
+                  f'[a{i}]scale=270:480:force_original_aspect_ratio=increase,crop=270:480,boxblur=10,scale={W}:{H}[bg{i}];'
+                  f'[b{i}]scale={W}:{H}:force_original_aspect_ratio=decrease[fg{i}];'
+                  f'[bg{i}][fg{i}]overlay=(W-w)/2:(H-h)/2,format=yuv420p,trim=duration={ln},setpts=PTS-STARTPTS[v{i}]')
+    n = len(segs)
+    fc.append(''.join(f'[v{i}]' for i in range(n)) + f'concat=n={n}:v=1:a=0[cat]')
+    tr, st = TRACKS[j.get('track', 0) % len(TRACKS)]
+    args += ['-i', f'{tmp}/top.png', '-i', f'{tmp}/end.png', '-ss', str(st), '-t', f'{total:.2f}', '-i', f'{REPO}/assets/music/{tr}']
+    e0 = max(total - 4.5, 3.2)
+    fc.append(f'[cat][{n}:v]overlay=0:0:enable=\'lt(t,3)\'[t1];[t1][{n+1}:v]overlay=0:0:enable=\'gte(t,{e0:.2f})\'[vout]')
+    fc.append(f'[{n+2}:a]afade=t=in:d=0.4,afade=t=out:st={total-1.5:.2f}:d=1.5[aud]')
+    out = j['out'] if j['out'].startswith('/') else f'{REPO}/{j["out"]}'
+    os.makedirs(os.path.dirname(out), exist_ok=True)
+    args += ['-filter_complex', ';'.join(fc), '-map', '[vout]', '-map', '[aud]', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '21',
+             '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', '-t', f'{total:.2f}', out]
+    subprocess.run(args, check=True); print('OK', out, f'{total:.1f}s')
+
+
+if __name__ == '__main__':
+    main(sys.argv[1])
