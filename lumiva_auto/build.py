@@ -14,6 +14,7 @@ import json, sys, os, re, datetime as D, copy
 from PIL import Image
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from design import *
+import slideshow
 
 RAW = 'https://raw.githubusercontent.com/danieljames12397-star/product-video-maker/main/'
 SH = 'Free tracked shipping to the US, UK, Canada, Australia & Europe ✨'
@@ -40,7 +41,7 @@ def check_text(where, t):
 
 def main(path):
     plan = json.load(open(path)); batch = plan['batch']
-    now = D.datetime.utcnow()
+    now = D.datetime.now(D.timezone.utc).replace(tzinfo=None)
     hist = json.load(open(f'{HERE}/history.json'))
     used = {h['key'] for h in hist['posts']} | {h['key'] for h in hist['pins']}
     posts, pins, sheet = [], [], []
@@ -79,7 +80,14 @@ def main(path):
         posts.append(dict(key=f'lumiva-{k}-threads', **mk('threads', '', '', th, t)))
         tk = copy.deepcopy(TPL['tiktok']); cap = body + 'Shop: ' + L('tiktok') + '\n\n' + tags
         if len(cap) > 2000: fail(f'{k}: TikTok caption too long')
-        tk['content'] = cap; tk['tiktokSettings']['description'] = cap; tk['mediaItems'] = [{'type': 'image', 'url': u} for u in U]
+        tk['content'] = cap; tk['tiktokSettings']['description'] = cap
+        if plan.get('tiktok_mode', 'video') == 'video':  # TikTok rejected public photo posts from Dec 2026; video always works
+            os.makedirs(f'{REPO}/assets/videos/lumiva', exist_ok=True)
+            slideshow.make(f'{REPO}/assets/lumiva/{k}', f'{REPO}/assets/videos/lumiva/{k}.mp4', len(posts))
+            tk['mediaItems'] = [{'type': 'video', 'url': f'{RAW}assets/videos/lumiva/{k}.mp4'}]
+            ts = tk['tiktokSettings']; ts.pop('autoAddMusic', None); ts.pop('photoCoverIndex', None); ts['allowDuet'] = True; ts['allowStitch'] = True
+        else:
+            tk['mediaItems'] = [{'type': 'image', 'url': u} for u in U]
         tk['scheduledFor'] = Z(t - D.timedelta(hours=2))
         posts.append(dict(key=f'lumiva-{k}-tiktok', **mk('tiktok', '', '', tk, t - D.timedelta(hours=4))))
     for pi in plan.get('pins', []):
