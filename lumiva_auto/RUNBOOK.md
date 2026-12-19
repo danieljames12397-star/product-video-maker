@@ -22,7 +22,7 @@ The owner (Promise) talks in English. He does not want to be asked questions by 
    - "rejecting public photo posts" (TikTok): rebuild as a video: `python3 lumiva_auto/slideshow.py assets/lumiva/<key> assets/videos/lumiva/<key>.mp4`, push, then POST a new Zernio post (same content, video mediaItem, tiktokSettings without autoAddMusic/photoCoverIndex, scheduledFor = next free 08:00 or 20:00 JST within 2 days, never the same product twice in a day on that account), via 7514917 method post to `https://zernio.com/api/v1/posts`.
    - BASE (Deco Dwelling shop, decodwelling.base.shop links) TikTok photo posts that failed with the public-photo rejection: the owner chose to keep BASE as photo posts. Retry each once with `POST https://zernio.com/api/v1/posts/<id>/retry` if it failed less than 4 days ago. If TikTok still rejects it, leave it and only count it in the report ("TikTok still rejecting photo posts: N BASE posts waiting"). Never convert BASE posts to video. Etsy (etsy.com links) failed photo posts: rebuild as a video with `python3 lumiva_auto/slideshow.py --files <out.mp4> <n> <slide images...>` and re-create the post like the Lumiva case above.
    - Anything else: try `POST https://zernio.com/api/v1/posts/<id>/retry` once; if it fails again, fix the cause (image URL, title length, etc.) and re-create it.
-2. Post Queue errors: list records (data_store_record_list, all pages, save to files) and run `python3 lumiva_auto/status.py <pages...>`. For each `ERROR` from the last 10 days: fix the cause if visible in `result`, then requeue a copy with key `<old key>-r1` (status pending, publish_at = next 10:00 JST that has no post of that product) through a small queue file and the Loader.
+2. Post Queue errors: list records (data_store_record_list, all pages, save to files) and run `python3 lumiva_auto/status.py <pages...>`. For each `ERROR` (status `error` or `error_alerted`) from the last 10 days: fix the cause if visible in `result`, then requeue a copy with key `<old key>-r1` (status pending, publish_at = next 10:00 JST that has no post of that product) through a small queue file and the Loader.
 3. Check that 6949302 ran successfully in the last 2 hours of due posts (scenario_execution_list); if it errored, inspect and fix.
 
 ### 2. Is a new batch needed?
@@ -61,3 +61,9 @@ Otherwise skip to step 5.
 
 ### 5. Report
 Finish with 3–5 short lines: what was fixed, what was scheduled (dates), anything the owner must do (e.g. new product needs photos, a connection expired). Send it as a push notification only if the owner must do something or something could not be fixed; otherwise just end with the summary. Never claim a post went out unless Zernio/Make shows it.
+
+## Phone alerts (owner's rule 2026-12-19)
+The owner gets ntfy phone alerts for failures:
+- Make "Failed Post Alert (ntfy, hourly)" (7485264) alerts every Post Queue record with status `error` from the last 48 h, then sets it to `error_alerted`. Treat `error_alerted` exactly like `error` (still needs fixing and requeueing).
+- Make "Zernio Failed Post Alert (ntfy, hourly)" (7516063) alerts every Zernio post (TikTok, Pinterest) that failed in the last hour.
+- Any failure inside a Claude task that stops a post or video (build fails, Make/CJ/ElevenLabs error you can't fix, queue load fails, verification shows a missing record): run Make on-demand scenario 7516069 "Phone Alert (ntfy)" with inputs `title` (short, e.g. "Lumiva video failed") and `message` (what failed, what you did, what the owner must do, if anything). One alert per problem per run; never for a normal run with nothing wrong.

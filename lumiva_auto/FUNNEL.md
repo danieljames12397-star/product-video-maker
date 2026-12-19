@@ -31,3 +31,9 @@ Owner: Promise. He asked (2026-12-19) for an automation that finds where visitor
 
 ## Never
 Invent numbers; claim a cause without the data; change prices, names, policies or variations; delete photos or products; touch BASE or Etsy; put API keys in chat.
+
+## Phone alerts (owner's rule 2026-12-19)
+The owner gets ntfy phone alerts for failures:
+- Make "Failed Post Alert (ntfy, hourly)" (7485264) alerts every Post Queue record with status `error` from the last 48 h, then sets it to `error_alerted`. Treat `error_alerted` exactly like `error` (still needs fixing and requeueing).
+- Make "Zernio Failed Post Alert (ntfy, hourly)" (7516063) alerts every Zernio post (TikTok, Pinterest) that failed in the last hour.
+- Any failure inside a Claude task that stops a post or video (build fails, Make/CJ/ElevenLabs error you can't fix, queue load fails, verification shows a missing record): run Make on-demand scenario 7516069 "Phone Alert (ntfy)" with inputs `title` (short, e.g. "Lumiva video failed") and `message` (what failed, what you did, what the owner must do, if anything). One alert per problem per run; never for a normal run with nothing wrong.

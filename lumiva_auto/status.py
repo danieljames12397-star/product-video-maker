@@ -8,4 +8,4 @@ lum={k:v for k,v in recs.items() if k.startswith('lumiva-')}
 posts=[v['publish_at'] for k,v in lum.items() if k.endswith('-ig')]; pins=[v['publish_at'] for k,v in lum.items() if v.get('network')=='pin']
 print('records',len(recs),'| last Lumiva carousel (ig) publish_at:',max(posts) if posts else None,'| last Lumiva pin:',max(pins) if pins else None)
 for k,v in sorted(recs.items(),key=lambda x:x[1].get('publish_at','')):
-    if v.get('status')=='error': print('ERROR',k,v.get('network'),v.get('publish_at'),(v.get('result') or '')[:200])
+    if v.get('status') in ('error','error_alerted'): print('ERROR',k,v.get('network'),v.get('publish_at'),(v.get('result') or '')[:200])
