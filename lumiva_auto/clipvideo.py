@@ -9,6 +9,7 @@ job.json = {
   "segments": [["/path/clip1.mp4", 2.0, 4.0], ["/path/clip2.mp4", 0.5, 3.5]],   # [file, start s, length s]
   "crop": {"/path/clip1.mp4": [x, y, w, h]},   # optional: crop away supplier logos/text (pixels of the source)
   "track": 0,
+  "voiceover": "path/to/voice.mp3",           # optional AI voiceover (only for clips with NO voice); music is lowered under it
   "keep_audio": false                          # true = keep the clips' own sound (someone talking) with the music quiet underneath
 }
 Before using keep_audio, check the clips really contain speech (listen/transcribe); many CJ clips are muted or have only music.
@@ -69,7 +70,12 @@ def main(job):
     args += ['-i', f'{tmp}/top.png', '-i', f'{tmp}/end.png', '-ss', str(st), '-t', f'{total:.2f}', '-i', f'{REPO}/assets/music/{tr}']
     e0 = max(total - 4.5, 3.2)
     fc.append(f'[cat][{n}:v]overlay=0:0:enable=\'lt(t,3)\'[t1];[t1][{n+1}:v]overlay=0:0:enable=\'gte(t,{e0:.2f})\'[vout]')
-    if j.get('keep_audio'):
+    if j.get('voiceover'):
+        args_vo = j['voiceover']
+        fc.append(f'[{n+3}:a]adelay=400|400,aresample=44100,aformat=channel_layouts=stereo,loudnorm=I=-15:TP=-1.5,apad[vo]')
+        fc.append(f'[{n+2}:a]volume=0.16,afade=t=in:d=0.4[bgm]')
+        fc.append(f'[vo][bgm]amix=inputs=2:duration=shortest:normalize=0,atrim=duration={total:.2f},afade=t=out:st={total-1.2:.2f}:d=1.2[aud]')
+    elif j.get('keep_audio'):
         parts = []
         for i, (f, st, ln) in enumerate(segs):
             has = subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'a', '-show_entries', 'stream=index', '-of', 'csv=p=0', f], capture_output=True, text=True).stdout.strip()
@@ -85,6 +91,8 @@ def main(job):
         fc.append(f'[{n+2}:a]afade=t=in:d=0.4,afade=t=out:st={total-1.5:.2f}:d=1.5[aud]')
     out = j['out'] if j['out'].startswith('/') else f'{REPO}/{j["out"]}'
     os.makedirs(os.path.dirname(out), exist_ok=True)
+    if j.get('voiceover'):
+        args += ['-i', j['voiceover'] if j['voiceover'].startswith('/') else f'{REPO}/{j["voiceover"]}']
     args += ['-filter_complex', ';'.join(fc), '-map', '[vout]', '-map', '[aud]', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '21',
              '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', '-t', f'{total:.2f}', out]
     subprocess.run(args, check=True); print('OK', out, f'{total:.1f}s')

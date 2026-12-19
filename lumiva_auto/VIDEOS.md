@@ -32,6 +32,14 @@ Owner: Promise. Decided 2026-12-19: CJ supplier videos are downloaded AUTOMATICA
    - Spread: at most one clip video per day, never on a day that product already has a post on that account (check the Post Queue), starting from the first free day within the next 3 days.
 5. Verify the records saved (read back), add the source files to videos_done.json with the date and output video, commit and push.
 
+## Voice and versions (owner's decision 2026-12-19)
+- **Clip has a real person talking** (speech you can hear): keep it (`keep_audio: true`). **Never add an AI voiceover on top.**
+- **No voice in the clips** (muted, music only, or near-silent: about -40 dB or quieter on the talking parts): add an **AI voiceover** that matches the scenes:
+  1. Plan the segments first, then write a script whose lines follow the order of the shots (e.g. "Okay, I'm obsessed" over the model; "eighteen K gold plated, waterproof" over the close-up; price + "shipping is free" over the end card). 30–45 words for a 15–20 s video. Casual, first-person UGC tone, American English. Only facts from catalog.json (material, size, price, free tracked shipping); no "never fades", "hypoallergenic", reviews, discounts or scarcity. Say prices in words ("about eighteen dollars").
+  2. ElevenLabs `creative_generate_speech`: model `eleven_v4`, voice "Emma - Natural UGC Storyteller" `khRJR4biCazcMtaSblGC` (vary with "Roxy" `a1OczCXSqtrzJryFHE6V` or "Bonnie" `bdnrgqVhA7BVIZlGQA4R` for other versions), `generations_count: 1` (never retry a generation call: each call is charged). Get the file link with `creative_get_flow_run_status`, download it with curl into `assets/voice/<key>.mp3`, push it, and pass it as `voiceover` in the job.
+  3. If the download host is blocked or the ElevenLabs call fails: make the video music-only and say so in the report (don't route the download through Make).
+- **Several versions per product:** from a product's clips make up to 3 different versions (different order and segments, different hook, different voiceover script/voice, different music track). Schedule them at least 5 days apart so the product keeps appearing on TikTok (both accounts), Instagram Reels and Facebook Reels without repeating the same video. Make the first version on the first run, the others on later runs (at most 2 new videos per run in total).
+
 ## C. Report (SendUserMessage, max 5 lines)
 New products checked (which have CJ videos → "download them into folder NN_…"), videos edited and scheduled (product, dates), files skipped and why, anything that needs him (photos for a new product, CJ downloads failing 3 runs in a row). If nothing new, send nothing.
 
