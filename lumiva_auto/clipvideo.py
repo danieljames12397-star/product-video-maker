@@ -8,8 +8,10 @@ job.json = {
   "name": "Starfish Earrings", "price": "About $18",
   "segments": [["/path/clip1.mp4", 2.0, 4.0], ["/path/clip2.mp4", 0.5, 3.5]],   # [file, start s, length s]
   "crop": {"/path/clip1.mp4": [x, y, w, h]},   # optional: crop away supplier logos/text (pixels of the source)
-  "track": 0
+  "track": 0,
+  "keep_audio": false                          # true = keep the clips' own sound (someone talking) with the music quiet underneath
 }
+Before using keep_audio, check the clips really contain speech (listen/transcribe); many CJ clips are muted or have only music.
 Rules: total 12-25 s; each segment 2-5 s; never keep frames with supplier logos, watermarks, Chinese text or other shops' names (crop or skip).
 """
 import json, os, subprocess, sys, tempfile
@@ -67,7 +69,20 @@ def main(job):
     args += ['-i', f'{tmp}/top.png', '-i', f'{tmp}/end.png', '-ss', str(st), '-t', f'{total:.2f}', '-i', f'{REPO}/assets/music/{tr}']
     e0 = max(total - 4.5, 3.2)
     fc.append(f'[cat][{n}:v]overlay=0:0:enable=\'lt(t,3)\'[t1];[t1][{n+1}:v]overlay=0:0:enable=\'gte(t,{e0:.2f})\'[vout]')
-    fc.append(f'[{n+2}:a]afade=t=in:d=0.4,afade=t=out:st={total-1.5:.2f}:d=1.5[aud]')
+    if j.get('keep_audio'):
+        parts = []
+        for i, (f, st, ln) in enumerate(segs):
+            has = subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'a', '-show_entries', 'stream=index', '-of', 'csv=p=0', f], capture_output=True, text=True).stdout.strip()
+            if has:
+                fc.append(f'[{i}:a]aresample=44100,aformat=channel_layouts=stereo,atrim=duration={ln},asetpts=PTS-STARTPTS[sa{i}]')
+            else:
+                fc.append(f'anullsrc=r=44100:cl=stereo,atrim=duration={ln}[sa{i}]')
+            parts.append(f'[sa{i}]')
+        fc.append(''.join(parts) + f'concat=n={n}:v=0:a=1,loudnorm=I=-16:TP=-1.5[voice]')
+        fc.append(f'[{n+2}:a]volume=0.18,afade=t=in:d=0.4[bgm]')
+        fc.append(f'[voice][bgm]amix=inputs=2:duration=first:normalize=0,afade=t=out:st={total-1.5:.2f}:d=1.5[aud]')
+    else:
+        fc.append(f'[{n+2}:a]afade=t=in:d=0.4,afade=t=out:st={total-1.5:.2f}:d=1.5[aud]')
     out = j['out'] if j['out'].startswith('/') else f'{REPO}/{j["out"]}'
     os.makedirs(os.path.dirname(out), exist_ok=True)
     args += ['-filter_complex', ';'.join(fc), '-map', '[vout]', '-map', '[aud]', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '21',
