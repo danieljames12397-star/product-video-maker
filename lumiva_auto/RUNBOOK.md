@@ -34,7 +34,7 @@ Otherwise skip to step 5.
 ### 3. Plan and build the batch
 1. Read `lumiva_auto/catalog.json` (true facts from the Square listings), `history.json` (what was posted when) and `photo_notes.json`.
 2. Check the products are still live: run Make 6961616 (Lumiva Square API Call) with url `/v2/catalog/search`, method `POST`, body `{"object_types":["ITEM"],"limit":100}` (result is large: save it to a file); compare `square_id` in catalog.json with `outputs.tool_output.body.objects[].id` (skip is_deleted or item_data.is_archived). Only post items that exist and are not archived. If Square has a product not in catalog.json, add it to the report as "new product needs photos" (do not post it yet).
-3. Pick products: least recently posted first (history.json), seasonal ones first in season (Valentine items p20–p23 until Feb 12; Valentine words are banned by build.py after Feb 14).
+3. If `lumiva_auto/focus.json` exists (written by the weekly funnel check), give its "more" products extra slots and its "less" products fewer, and follow its note. Then pick products: least recently posted first (history.json), seasonal ones first in season (Valentine items p20–p23 until Feb 12; Valentine words are banned by build.py after Feb 14).
 4. Look at photos: `python3 lumiva_auto/photos.py <p> <p> ...` then open `lumiva_auto/review/photos.jpg` with Read. Follow photo_notes.json. Use photos that make the jewellery clear; on-model photos are best for covers and pins.
 5. Write `lumiva_auto/plans/<batch>.json` (batch = first date, e.g. `2027-01-09`). Format (see build.py): 
    ```
