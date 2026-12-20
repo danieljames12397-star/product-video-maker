@@ -1,1 +1,43 @@
-{"first_run_done": false, "files": {}}
+{
+ "first_run_done": true,
+ "files": {
+  "09/409cdc877bd471efaa354531958d0102.mp4": {
+   "date": "2026-12-20",
+   "video": "assets/videos/lumiva/clip-09-2026-12-20.mp4"
+  },
+  "09/5067c9ed7bd371efbfef5017e1f90102.mp4": {
+   "date": "2026-12-20",
+   "video": "assets/videos/lumiva/clip-09-2026-12-20.mp4"
+  },
+  "09/a0e97a377bd471ef92575420848c0102.mp4": {
+   "date": "2026-12-20",
+   "video": "assets/videos/lumiva/clip-09-2026-12-20.mp4"
+  },
+  "09/d05856677bd471ef80234531958c0102.mp4": {
+   "date": "2026-12-20",
+   "skipped": "shows silver pair next to gold in every frame (shop sells gold only)"
+  },
+  "22/f0d0f631c91171ee807e5420848c0102.mp4": {
+   "date": "2026-12-20",
+   "skipped": "not this product (rope bracelets) and shows another shop's name"
+  }
+ },
+ "versions": {
+  "09": [
+   {
+    "date": "2026-12-20",
+    "video": "assets/videos/lumiva/clip-09-2026-12-20.mp4",
+    "voice": "Emma",
+    "track": 2,
+    "hook": "Summer on your ears, all year long",
+    "first_post": "2026-12-21",
+    "next_version_not_before": "2026-12-26"
+   }
+  ]
+ },
+ "pending_downloads": {
+  "01": "CJ 1600200 twice on 2026-12-20",
+  "03": "saved file was a CDN 504 error page (deleted) on 2026-12-20; re-run 7515758",
+  "10": "CJ 1600200 twice on 2026-12-20 (new: 1 CJ video found)"
+ }
+}
