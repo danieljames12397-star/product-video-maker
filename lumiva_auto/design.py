@@ -92,6 +92,11 @@ def label(im, t, top=False):
     return im
 
 
+import sys as _s, os as _o
+_s.path.insert(0, _o.path.dirname(_o.path.abspath(__file__)))
+import promo
+
+
 def end(im, name, sub, price):
     c = Image.new('RGB', (W, W), DK); c.paste(im.crop((270, 0, 810, 1080)), (0, 0)); d = ImageDraw.Draw(c)
     d.line((540, 0, 540, W), fill=GD, width=6); x = 594; y = 250
@@ -104,7 +109,11 @@ def end(im, name, sub, price):
     for l in wrap(d, sub, F(DM, 32, 400), 430):
         d.text((x, y), l, font=F(DM, 32, 400), fill=(222, 208, 192)); y += 44
     y += 26; d.text((x, y), price, font=F(DM, 54, 700), fill=WH); y += 78
-    d.text((x, y), 'Free tracked shipping', font=F(DM, 32, 400), fill=(222, 208, 192)); y += 80
+    d.text((x, y), 'Free tracked shipping', font=F(DM, 32, 400), fill=(222, 208, 192)); y += 50
+    if promo.card():
+        for l in wrap(d, promo.card(), F(DM, 28, 700), 440):
+            d.text((x, y), l, font=F(DM, 28, 700), fill=(214, 184, 138)); y += 38
+    y += 30
     d.rounded_rectangle((x, y, x + 300, y + 86), 43, fill=GD); d.text((x + 150, y + 43), 'SHOP NOW', font=F(DM, 34, 700), fill=WH, anchor='mm')
     return c
 

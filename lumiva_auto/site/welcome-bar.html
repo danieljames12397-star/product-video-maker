@@ -1,0 +1,16 @@
+<!-- Lumiva: first-order code bar (WELCOME10). Paste into Square Online > Website > Settings > Tracking tools as a new custom code. Remove after 2027-02-15. -->
+<script>
+(function () {
+  if (new Date() > new Date('2027-02-16')) return;
+  function add() {
+    if (document.getElementById('lumiva-welcome-bar')) return;
+    var b = document.createElement('div');
+    b.id = 'lumiva-welcome-bar';
+    b.textContent = 'First order? Use code WELCOME10 for \u00a5500 (about $3) off at checkout';
+    b.style.cssText = 'background:#2b211b;color:#f3e9dc;text-align:center;font:600 14px/1.4 -apple-system,Segoe UI,Arial,sans-serif;padding:9px 12px;letter-spacing:.2px;position:relative;z-index:9999';
+    document.body.insertBefore(b, document.body.firstChild);
+  }
+  if (document.body) add(); else document.addEventListener('DOMContentLoaded', add);
+  setTimeout(add, 1500);
+})();
+</script>

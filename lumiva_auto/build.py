@@ -17,6 +17,8 @@ from design import *
 import slideshow
 
 RAW = 'https://raw.githubusercontent.com/danieljames12397-star/product-video-maker/main/'
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import promo
 SH = 'Free tracked shipping to the US, UK, Canada, Australia & Europe ✨'
 BANNED = ['never fade', 'no fading', "won't fade", 'will not fade', 'tarnish-free', 'tarnish free', 'real gold', 'solid gold',
           'hypoallergenic', 'reviews', 'sold out', 'limited stock', 'only a few left', '% off', 'discount', 'sale ends']
@@ -69,7 +71,7 @@ def main(path):
         sheet.append(('post', k, ims))
         L = lambda s: f"{c['link']}?utm_source={s}&utm_medium=social&utm_campaign=lumiva_auto&utm_content={k}"
         shop = lambda s: 'Shop it here 👉 ' + L(s)
-        body = f"{po['hook']}\n\n{po['desc']}\n\n" + '\n'.join('✓ ' + x for x in po['bullets']) + f"\n\n{po['price']} · {SH}\n\n"
+        body = f"{po['hook']}\n\n{po['desc']}\n\n" + '\n'.join('✓ ' + x for x in po['bullets']) + f"\n\n{po['price']} · {SH}\n" + (promo.caption() + '\n' if promo.caption() else '') + '\n'
         tags = po.get('tags') or c['tags']
         mk = lambda net, cap, fc, m, at: dict(network=net, publish_at=Z(at), status='pending', product=c['product'], caption=cap, first_comment=fc, media_json=json.dumps(m, ensure_ascii=False))
         posts.append(dict(key=f'lumiva-{k}-ig', **mk('ig_carousel', body + 'Shop link in the comments 👇\n\n' + tags, shop('instagram'), {'files': [{'media_type': 'IMAGE', 'image_url': u} for u in U]}, t)))
