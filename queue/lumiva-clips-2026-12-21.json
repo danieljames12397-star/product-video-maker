@@ -1,0 +1,42 @@
+[
+ {
+  "key": "lumiva-clip-10-2026-12-22-tiktok",
+  "network": "tiktok",
+  "publish_at": "2026-12-22T10:00:00.000Z",
+  "status": "pending",
+  "product": "Lumiva – Teardrop Earrings",
+  "caption": "",
+  "first_comment": "",
+  "media_json": "{\"content\": \"Gold or silver? Help me choose 💛🤍\\n\\n✓ 18K gold plated or silver tone\\n✓ Stainless steel: resists water and sweat\\n✓ About 3.4 × 2 cm, light enough to wear all day\\n\\nTeardrop Earrings, about $18. Free tracked shipping to the US, UK, Canada, Australia & Europe.\\nShop: https://lumiva-jewelry.square.site/product/teardrop-earrings-chunky-double-drop-18k-gold-or-silver-tone/AB4OKDF3UNOJJ5KVMNTZ5QV5?utm_source=tiktok&utm_medium=social&utm_campaign=lumiva_clips&utm_content=clip10\\n\\n#teardropearrings #chunkyearrings #goldearrings #trendingjewelry #statementearrings\", \"mediaItems\": [{\"type\": \"video\", \"url\": \"https://raw.githubusercontent.com/danieljames12397-star/product-video-maker/main/assets/videos/lumiva/clip-10-2026-12-21.mp4\"}], \"platforms\": [{\"platform\": \"tiktok\", \"accountId\": \"6af02036edbf0fab4ff9dd42\"}], \"scheduledFor\": \"2026-12-22T12:00:00.000Z\", \"tiktokSettings\": {\"privacyLevel\": \"PUBLIC_TO_EVERYONE\", \"allowComment\": true, \"contentPreviewConfirmed\": true, \"expressConsentGiven\": true, \"commercialContentType\": \"none\", \"allowDuet\": true, \"allowStitch\": true, \"description\": \"Gold or silver? Help me choose 💛🤍\\n\\n✓ 18K gold plated or silver tone\\n✓ Stainless steel: resists water and sweat\\n✓ About 3.4 × 2 cm, light enough to wear all day\\n\\nTeardrop Earrings, about $18. Free tracked shipping to the US, UK, Canada, Australia & Europe.\\nShop: https://lumiva-jewelry.square.site/product/teardrop-earrings-chunky-double-drop-18k-gold-or-silver-tone/AB4OKDF3UNOJJ5KVMNTZ5QV5?utm_source=tiktok&utm_medium=social&utm_campaign=lumiva_clips&utm_content=clip10\\n\\n#teardropearrings #chunkyearrings #goldearrings #trendingjewelry #statementearrings\"}}"
+ },
+ {
+  "key": "lumiva-clip-10-2026-12-23-threads",
+  "network": "threads",
+  "publish_at": "2026-12-23T01:30:00.000Z",
+  "status": "pending",
+  "product": "Lumiva – Teardrop Earrings",
+  "caption": "",
+  "first_comment": "",
+  "media_json": "{\"query\": \"mutation P($i: CreatePostInput!) { createPost(input: $i) { ... on PostActionSuccess { post { id } } ... on MutationError { message } } }\", \"variables\": {\"i\": {\"channelId\": \"6afc449bece6dfde5ff68a39\", \"schedulingType\": \"automatic\", \"mode\": \"shareNow\", \"needsApproval\": false, \"text\": \"Gold or silver? Help me choose 💛🤍\\n\\n✓ 18K gold plated or silver tone\\n✓ Stainless steel: resists water and sweat\\n✓ About 3.4 × 2 cm, light enough to wear all day\\n\\nTeardrop Earrings, about $18. Free tracked shipping to the US, UK, Canada, Australia & Europe.\\nShop: https://lumiva-jewelry.square.site/product/teardrop-earrings-chunky-double-drop-18k-gold-or-silver-tone/AB4OKDF3UNOJJ5KVMNTZ5QV5?utm_source=tiktok&utm_medium=social&utm_campaign=tiktok_success_fuel&utm_content=clip10\\n\\n#teardropearrings #chunkyearrings #goldearrings #trendingjewelry #statementearrings\", \"assets\": [{\"video\": {\"url\": \"https://raw.githubusercontent.com/danieljames12397-star/product-video-maker/main/assets/videos/lumiva/clip-10-2026-12-21.mp4\"}}], \"metadata\": {\"tiktok\": {\"isBrandOrganic\": true}}}}}"
+ },
+ {
+  "key": "lumiva-clip-10-2026-12-22-ig_reel",
+  "network": "ig_reel",
+  "publish_at": "2026-12-22T09:30:00.000Z",
+  "status": "pending",
+  "product": "Lumiva – Teardrop Earrings",
+  "caption": "Gold or silver? Help me choose 💛🤍\n\n✓ 18K gold plated or silver tone\n✓ Stainless steel: resists water and sweat\n✓ About 3.4 × 2 cm, light enough to wear all day\n\nAbout $18 · Free tracked shipping to the US, UK, Canada, Australia & Europe ✨\n\nShop link in the comments 👇\n\n#teardropearrings #chunkyearrings #goldearrings #trendingjewelry #statementearrings",
+  "first_comment": "Shop it here 👉 https://lumiva-jewelry.square.site/product/teardrop-earrings-chunky-double-drop-18k-gold-or-silver-tone/AB4OKDF3UNOJJ5KVMNTZ5QV5?utm_source=instagram&utm_medium=social&utm_campaign=lumiva_clips&utm_content=clip10",
+  "video_url": "https://raw.githubusercontent.com/danieljames12397-star/product-video-maker/main/assets/videos/lumiva/clip-10-2026-12-21.mp4"
+ },
+ {
+  "key": "lumiva-clip-10-2026-12-22-fb_reel",
+  "network": "fb_reel",
+  "publish_at": "2026-12-22T09:30:00.000Z",
+  "status": "pending",
+  "product": "Lumiva – Teardrop Earrings",
+  "title": "Teardrop Earrings",
+  "caption": "Gold or silver? Help me choose 💛🤍\n\n✓ 18K gold plated or silver tone\n✓ Stainless steel: resists water and sweat\n✓ About 3.4 × 2 cm, light enough to wear all day\n\nAbout $18 · Free tracked shipping to the US, UK, Canada, Australia & Europe ✨\nShop: https://lumiva-jewelry.square.site/product/teardrop-earrings-chunky-double-drop-18k-gold-or-silver-tone/AB4OKDF3UNOJJ5KVMNTZ5QV5?utm_source=facebook&utm_medium=social&utm_campaign=lumiva_clips&utm_content=clip10\n\n#teardropearrings #chunkyearrings #goldearrings #trendingjewelry #statementearrings",
+  "video_url": "https://raw.githubusercontent.com/danieljames12397-star/product-video-maker/main/assets/videos/lumiva/clip-10-2026-12-21.mp4"
+ }
+]
