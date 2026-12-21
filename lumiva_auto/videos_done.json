@@ -20,6 +20,10 @@
   "22/f0d0f631c91171ee807e5420848c0102.mp4": {
    "date": "2026-12-20",
    "skipped": "not this product (rope bracelets) and shows another shop's name"
+  },
+  "10/a0deb1350e9571ef81c90675b3ed0102.mp4": {
+   "date": "2026-12-21",
+   "video": "assets/videos/lumiva/clip-10-2026-12-21.mp4"
   }
  },
  "versions": {
@@ -33,11 +37,25 @@
     "first_post": "2026-12-21",
     "next_version_not_before": "2026-12-26"
    }
+  ],
+  "10": [
+   {
+    "date": "2026-12-21",
+    "video": "assets/videos/lumiva/clip-10-2026-12-21.mp4",
+    "voice": "Emma",
+    "track": 4,
+    "hook": "Gold or silver? Help me choose",
+    "first_post": "2026-12-22",
+    "next_version_not_before": "2026-12-27"
+   }
   ]
  },
  "pending_downloads": {
-  "01": "CJ 1600200 twice on 2026-12-20",
-  "03": "saved file was a CDN 504 error page (deleted) on 2026-12-20; re-run 7515758",
-  "10": "CJ 1600200 twice on 2026-12-20 (new: 1 CJ video found)"
- }
+  "01": "CJ 1600200 twice on 2026-12-20 and twice on 2026-12-21",
+  "03": "504 error page (deleted) on 2026-12-20; CJ 1600200 twice on 2026-12-21; re-run 7515758"
+ },
+ "notes": [
+  "2026-12-21: loader 7485373 saved ig_reel/fb_reel records without video_url and title; always read back and repair with data_store_record_update.",
+  "2026-12-21: align.py word times were up to ~1 s off for clip 10; the ElevenLabs run status returns exact word timings ('words'), use those."
+ ]
 }
