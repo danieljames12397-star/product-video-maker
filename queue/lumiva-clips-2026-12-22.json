@@ -1,0 +1,82 @@
+[
+ {
+  "key": "lumiva-clip-01-2026-12-23-tiktok",
+  "network": "tiktok",
+  "publish_at": "2026-12-23T10:00:00.000Z",
+  "status": "pending",
+  "product": "Lumiva – Initial Pendant Necklace",
+  "caption": "",
+  "first_comment": "",
+  "media_json": "{\"content\": \"Wear your initial (or theirs) 💛\\n\\n✓ Letters A–Z in a gold filigree frame\\n✓ Stainless steel, gold tone: resists water and sweat\\n✓ Gold link chain, made for everyday wear\\n\\nInitial Pendant Necklace, about $15. Free tracked shipping to the US, UK, Canada, Australia & Europe.\\nShop: https://lumiva-jewelry.square.site/product/initial-pendant-necklace-gold-filigree-letter-a-z-waterproof-stainless-steel/QV25UUPFAGNCX2FYNQ5P5NJM?utm_source=tiktok&utm_medium=social&utm_campaign=lumiva_clips&utm_content=clip01\\n\\n#initialnecklace #personalizedgift #goldnecklace #daintyjewelry #giftforher\", \"mediaItems\": [{\"type\": \"video\", \"url\": \"https://raw.githubusercontent.com/danieljames12397-star/product-video-maker/main/assets/videos/lumiva/clip-01-2026-12-22.mp4\"}], \"platforms\": [{\"platform\": \"tiktok\", \"accountId\": \"6af02036edbf0fab4ff9dd42\"}], \"scheduledFor\": \"2026-12-23T12:00:00.000Z\", \"tiktokSettings\": {\"privacyLevel\": \"PUBLIC_TO_EVERYONE\", \"allowComment\": true, \"contentPreviewConfirmed\": true, \"expressConsentGiven\": true, \"commercialContentType\": \"none\", \"allowDuet\": true, \"allowStitch\": true, \"description\": \"Wear your initial (or theirs) 💛\\n\\n✓ Letters A–Z in a gold filigree frame\\n✓ Stainless steel, gold tone: resists water and sweat\\n✓ Gold link chain, made for everyday wear\\n\\nInitial Pendant Necklace, about $15. Free tracked shipping to the US, UK, Canada, Australia & Europe.\\nShop: https://lumiva-jewelry.square.site/product/initial-pendant-necklace-gold-filigree-letter-a-z-waterproof-stainless-steel/QV25UUPFAGNCX2FYNQ5P5NJM?utm_source=tiktok&utm_medium=social&utm_campaign=lumiva_clips&utm_content=clip01\\n\\n#initialnecklace #personalizedgift #goldnecklace #daintyjewelry #giftforher\"}}"
+ },
+ {
+  "key": "lumiva-clip-01-2026-12-24-threads",
+  "network": "threads",
+  "publish_at": "2026-12-24T01:30:00.000Z",
+  "status": "pending",
+  "product": "Lumiva – Initial Pendant Necklace",
+  "caption": "",
+  "first_comment": "",
+  "media_json": "{\"query\": \"mutation P($i: CreatePostInput!) { createPost(input: $i) { ... on PostActionSuccess { post { id } } ... on MutationError { message } } }\", \"variables\": {\"i\": {\"channelId\": \"6afc449bece6dfde5ff68a39\", \"schedulingType\": \"automatic\", \"mode\": \"shareNow\", \"needsApproval\": false, \"text\": \"Wear your initial (or theirs) 💛\\n\\n✓ Letters A–Z in a gold filigree frame\\n✓ Stainless steel, gold tone: resists water and sweat\\n✓ Gold link chain, made for everyday wear\\n\\nInitial Pendant Necklace, about $15. Free tracked shipping to the US, UK, Canada, Australia & Europe.\\nShop: https://lumiva-jewelry.square.site/product/initial-pendant-necklace-gold-filigree-letter-a-z-waterproof-stainless-steel/QV25UUPFAGNCX2FYNQ5P5NJM?utm_source=tiktok&utm_medium=social&utm_campaign=tiktok_success_fuel&utm_content=clip01\\n\\n#initialnecklace #personalizedgift #goldnecklace #daintyjewelry #giftforher\", \"assets\": [{\"video\": {\"url\": \"https://raw.githubusercontent.com/danieljames12397-star/product-video-maker/main/assets/videos/lumiva/clip-01-2026-12-22.mp4\"}}], \"metadata\": {\"tiktok\": {\"isBrandOrganic\": true}}}}}"
+ },
+ {
+  "key": "lumiva-clip-01-2026-12-23-ig_reel",
+  "network": "ig_reel",
+  "publish_at": "2026-12-23T09:30:00.000Z",
+  "status": "pending",
+  "product": "Lumiva – Initial Pendant Necklace",
+  "caption": "Wear your initial (or theirs) 💛\n\n✓ Letters A–Z in a gold filigree frame\n✓ Stainless steel, gold tone: resists water and sweat\n✓ Gold link chain, made for everyday wear\n\nAbout $15 · Free tracked shipping to the US, UK, Canada, Australia & Europe ✨\n\nShop link in the comments 👇\n\n#initialnecklace #personalizedgift #goldnecklace #daintyjewelry #giftforher",
+  "first_comment": "Shop it here 👉 https://lumiva-jewelry.square.site/product/initial-pendant-necklace-gold-filigree-letter-a-z-waterproof-stainless-steel/QV25UUPFAGNCX2FYNQ5P5NJM?utm_source=instagram&utm_medium=social&utm_campaign=lumiva_clips&utm_content=clip01",
+  "video_url": "https://raw.githubusercontent.com/danieljames12397-star/product-video-maker/main/assets/videos/lumiva/clip-01-2026-12-22.mp4"
+ },
+ {
+  "key": "lumiva-clip-01-2026-12-23-fb_reel",
+  "network": "fb_reel",
+  "publish_at": "2026-12-23T09:30:00.000Z",
+  "status": "pending",
+  "product": "Lumiva – Initial Pendant Necklace",
+  "title": "Initial Pendant Necklace",
+  "caption": "Wear your initial (or theirs) 💛\n\n✓ Letters A–Z in a gold filigree frame\n✓ Stainless steel, gold tone: resists water and sweat\n✓ Gold link chain, made for everyday wear\n\nAbout $15 · Free tracked shipping to the US, UK, Canada, Australia & Europe ✨\nShop: https://lumiva-jewelry.square.site/product/initial-pendant-necklace-gold-filigree-letter-a-z-waterproof-stainless-steel/QV25UUPFAGNCX2FYNQ5P5NJM?utm_source=facebook&utm_medium=social&utm_campaign=lumiva_clips&utm_content=clip01\n\n#initialnecklace #personalizedgift #goldnecklace #daintyjewelry #giftforher",
+  "video_url": "https://raw.githubusercontent.com/danieljames12397-star/product-video-maker/main/assets/videos/lumiva/clip-01-2026-12-22.mp4"
+ },
+ {
+  "key": "lumiva-clip-03-2026-12-24-tiktok",
+  "network": "tiktok",
+  "publish_at": "2026-12-24T10:00:00.000Z",
+  "status": "pending",
+  "product": "Lumiva – Daisy Shell Collection",
+  "caption": "",
+  "first_comment": "",
+  "media_json": "{\"content\": \"Two layers of shell daisies 🌼\\n\\n✓ White shell daisies on a gold-tone double-layer chain\\n✓ Titanium steel: resists water and sweat\\n✓ Matching bracelet, earrings or the full set\\n\\nDaisy Shell Collection, from about $15. Free tracked shipping to the US, UK, Canada, Australia & Europe.\\nShop: https://lumiva-jewelry.square.site/product/daisy-shell-collection-gold-layered-necklace-bracelet-earrings/ZK4PGHEX5QEWW42R5BD6SWSB?utm_source=tiktok&utm_medium=social&utm_campaign=lumiva_clips&utm_content=clip03\\n\\n#daisynecklace #shelljewelry #goldjewelry #summerjewelry #giftset\", \"mediaItems\": [{\"type\": \"video\", \"url\": \"https://raw.githubusercontent.com/danieljames12397-star/product-video-maker/main/assets/videos/lumiva/clip-03-2026-12-22.mp4\"}], \"platforms\": [{\"platform\": \"tiktok\", \"accountId\": \"6af02036edbf0fab4ff9dd42\"}], \"scheduledFor\": \"2026-12-24T12:00:00.000Z\", \"tiktokSettings\": {\"privacyLevel\": \"PUBLIC_TO_EVERYONE\", \"allowComment\": true, \"contentPreviewConfirmed\": true, \"expressConsentGiven\": true, \"commercialContentType\": \"none\", \"allowDuet\": true, \"allowStitch\": true, \"description\": \"Two layers of shell daisies 🌼\\n\\n✓ White shell daisies on a gold-tone double-layer chain\\n✓ Titanium steel: resists water and sweat\\n✓ Matching bracelet, earrings or the full set\\n\\nDaisy Shell Collection, from about $15. Free tracked shipping to the US, UK, Canada, Australia & Europe.\\nShop: https://lumiva-jewelry.square.site/product/daisy-shell-collection-gold-layered-necklace-bracelet-earrings/ZK4PGHEX5QEWW42R5BD6SWSB?utm_source=tiktok&utm_medium=social&utm_campaign=lumiva_clips&utm_content=clip03\\n\\n#daisynecklace #shelljewelry #goldjewelry #summerjewelry #giftset\"}}"
+ },
+ {
+  "key": "lumiva-clip-03-2026-12-25-threads",
+  "network": "threads",
+  "publish_at": "2026-12-25T01:30:00.000Z",
+  "status": "pending",
+  "product": "Lumiva – Daisy Shell Collection",
+  "caption": "",
+  "first_comment": "",
+  "media_json": "{\"query\": \"mutation P($i: CreatePostInput!) { createPost(input: $i) { ... on PostActionSuccess { post { id } } ... on MutationError { message } } }\", \"variables\": {\"i\": {\"channelId\": \"6afc449bece6dfde5ff68a39\", \"schedulingType\": \"automatic\", \"mode\": \"shareNow\", \"needsApproval\": false, \"text\": \"Two layers of shell daisies 🌼\\n\\n✓ White shell daisies on a gold-tone double-layer chain\\n✓ Titanium steel: resists water and sweat\\n✓ Matching bracelet, earrings or the full set\\n\\nDaisy Shell Collection, from about $15. Free tracked shipping to the US, UK, Canada, Australia & Europe.\\nShop: https://lumiva-jewelry.square.site/product/daisy-shell-collection-gold-layered-necklace-bracelet-earrings/ZK4PGHEX5QEWW42R5BD6SWSB?utm_source=tiktok&utm_medium=social&utm_campaign=tiktok_success_fuel&utm_content=clip03\\n\\n#daisynecklace #shelljewelry #goldjewelry #summerjewelry #giftset\", \"assets\": [{\"video\": {\"url\": \"https://raw.githubusercontent.com/danieljames12397-star/product-video-maker/main/assets/videos/lumiva/clip-03-2026-12-22.mp4\"}}], \"metadata\": {\"tiktok\": {\"isBrandOrganic\": true}}}}}"
+ },
+ {
+  "key": "lumiva-clip-03-2026-12-24-ig_reel",
+  "network": "ig_reel",
+  "publish_at": "2026-12-24T09:30:00.000Z",
+  "status": "pending",
+  "product": "Lumiva – Daisy Shell Collection",
+  "caption": "Two layers of shell daisies 🌼\n\n✓ White shell daisies on a gold-tone double-layer chain\n✓ Titanium steel: resists water and sweat\n✓ Matching bracelet, earrings or the full set\n\nFrom about $15 · Free tracked shipping to the US, UK, Canada, Australia & Europe ✨\n\nShop link in the comments 👇\n\n#daisynecklace #shelljewelry #goldjewelry #summerjewelry #giftset",
+  "first_comment": "Shop it here 👉 https://lumiva-jewelry.square.site/product/daisy-shell-collection-gold-layered-necklace-bracelet-earrings/ZK4PGHEX5QEWW42R5BD6SWSB?utm_source=instagram&utm_medium=social&utm_campaign=lumiva_clips&utm_content=clip03",
+  "video_url": "https://raw.githubusercontent.com/danieljames12397-star/product-video-maker/main/assets/videos/lumiva/clip-03-2026-12-22.mp4"
+ },
+ {
+  "key": "lumiva-clip-03-2026-12-24-fb_reel",
+  "network": "fb_reel",
+  "publish_at": "2026-12-24T09:30:00.000Z",
+  "status": "pending",
+  "product": "Lumiva – Daisy Shell Collection",
+  "title": "Daisy Shell Collection",
+  "caption": "Two layers of shell daisies 🌼\n\n✓ White shell daisies on a gold-tone double-layer chain\n✓ Titanium steel: resists water and sweat\n✓ Matching bracelet, earrings or the full set\n\nFrom about $15 · Free tracked shipping to the US, UK, Canada, Australia & Europe ✨\nShop: https://lumiva-jewelry.square.site/product/daisy-shell-collection-gold-layered-necklace-bracelet-earrings/ZK4PGHEX5QEWW42R5BD6SWSB?utm_source=facebook&utm_medium=social&utm_campaign=lumiva_clips&utm_content=clip03\n\n#daisynecklace #shelljewelry #goldjewelry #summerjewelry #giftset",
+  "video_url": "https://raw.githubusercontent.com/danieljames12397-star/product-video-maker/main/assets/videos/lumiva/clip-03-2026-12-22.mp4"
+ }
+]
