@@ -24,6 +24,22 @@
   "10/a0deb1350e9571ef81c90675b3ed0102.mp4": {
    "date": "2026-12-21",
    "video": "assets/videos/lumiva/clip-10-2026-12-21.mp4"
+  },
+  "01/60745ab89a7d71efbff75017f0e80102.mp4": {
+   "date": "2026-12-22",
+   "video": "assets/videos/lumiva/clip-01-2026-12-22.mp4"
+  },
+  "01/906e15fb9a7d71ef8c255017f0f80102.mp4": {
+   "date": "2026-12-22",
+   "video": "assets/videos/lumiva/clip-01-2026-12-22.mp4"
+  },
+  "01/d021ed579a7e71ef801f4531959d0102.mp4": {
+   "date": "2026-12-22",
+   "skipped": "another shop's logo ('Sy') on the card in every frame"
+  },
+  "03/b0e5e1a81e4871ef9c9f6733a68f0102.mp4": {
+   "date": "2026-12-22",
+   "video": "assets/videos/lumiva/clip-03-2026-12-22.mp4"
   }
  },
  "versions": {
@@ -48,14 +64,34 @@
     "first_post": "2026-12-22",
     "next_version_not_before": "2026-12-27"
    }
+  ],
+  "01": [
+   {
+    "date": "2026-12-22",
+    "video": "assets/videos/lumiva/clip-01-2026-12-22.mp4",
+    "voice": "Emma",
+    "track": 1,
+    "hook": "Wear your initial (or theirs)",
+    "first_post": "2026-12-23",
+    "next_version_not_before": "2026-12-28"
+   }
+  ],
+  "03": [
+   {
+    "date": "2026-12-22",
+    "video": "assets/videos/lumiva/clip-03-2026-12-22.mp4",
+    "voice": "Emma",
+    "track": 5,
+    "hook": "Two layers of shell daisies",
+    "first_post": "2026-12-24",
+    "next_version_not_before": "2026-12-29"
+   }
   ]
  },
- "pending_downloads": {
-  "01": "CJ 1600200 twice on 2026-12-20 and twice on 2026-12-21",
-  "03": "504 error page (deleted) on 2026-12-20; CJ 1600200 twice on 2026-12-21; re-run 7515758"
- },
+ "pending_downloads": {},
  "notes": [
   "2026-12-21: loader 7485373 saved ig_reel/fb_reel records without video_url and title; always read back and repair with data_store_record_update.",
-  "2026-12-21: align.py word times were up to ~1 s off for clip 10; the ElevenLabs run status returns exact word timings ('words'), use those."
+  "2026-12-21: align.py word times were up to ~1 s off for clip 10; the ElevenLabs run status returns exact word timings ('words'), use those.",
+  "2026-12-22: 01 clips have burned-in TikTok captions (cropped below them / used text-free parts); 60745a cuts to a guy in a logo shirt at ~8.8 s, avoid. 03 clip: crop y>=300 to hide a butterfly necklace that isn't sold; avoid 7-11 s. faster-whisper can't download models (huggingface CDN blocked); CJ audio here was music/near-silent, so AI voice was used."
  ]
 }
