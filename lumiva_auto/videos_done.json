@@ -52,6 +52,17 @@
     "hook": "Summer on your ears, all year long",
     "first_post": "2026-12-21",
     "next_version_not_before": "2026-12-26"
+   },
+   {
+    "date": "2026-12-26",
+    "video": "assets/videos/lumiva/clip-09-2026-12-26.mp4",
+    "voice": null,
+    "track": 3,
+    "hook": "Coast to city, in one pair of earrings",
+    "first_post": "2026-12-27",
+    "next_version_not_before": "2027-01-01",
+    "segments": "a0e97a 5-9s, 409cdc 3-6s, 5067c9 1-4s + 13.8-16.6s, 409cdc 8.2-10.8s",
+    "note": "music-only: ElevenLabs free generations busy, take did not start (not charged)"
    }
   ],
   "10": [
@@ -92,6 +103,7 @@
  "notes": [
   "2026-12-21: loader 7485373 saved ig_reel/fb_reel records without video_url and title; always read back and repair with data_store_record_update.",
   "2026-12-21: align.py word times were up to ~1 s off for clip 10; the ElevenLabs run status returns exact word timings ('words'), use those.",
-  "2026-12-22: 01 clips have burned-in TikTok captions (cropped below them / used text-free parts); 60745a cuts to a guy in a logo shirt at ~8.8 s, avoid. 03 clip: crop y>=300 to hide a butterfly necklace that isn't sold; avoid 7-11 s. faster-whisper can't download models (huggingface CDN blocked); CJ audio here was music/near-silent, so AI voice was used."
+  "2026-12-22: 01 clips have burned-in TikTok captions (cropped below them / used text-free parts); 60745a cuts to a guy in a logo shirt at ~8.8 s, avoid. 03 clip: crop y>=300 to hide a butterfly necklace that isn't sold; avoid 7-11 s. faster-whisper can't download models (huggingface CDN blocked); CJ audio here was music/near-silent, so AI voice was used.",
+  "2026-12-26: repo clone was on a detached HEAD; check `git status -sb` shows main before committing. ElevenLabs answered 'free generations busy', so 09 v2 is music-only (no captions)."
  ]
 }
