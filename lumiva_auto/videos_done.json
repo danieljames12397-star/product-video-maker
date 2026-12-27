@@ -74,6 +74,16 @@
     "hook": "Gold or silver? Help me choose",
     "first_post": "2026-12-22",
     "next_version_not_before": "2026-12-27"
+   },
+   {
+    "date": "2026-12-27",
+    "video": "assets/videos/lumiva/clip-10-2026-12-27.mp4",
+    "voice": "Emma",
+    "track": 6,
+    "hook": "Liquid-metal shine, in gold or silver",
+    "first_post": "2026-12-28",
+    "next_version_not_before": "2027-01-02",
+    "segments": "a0deb1 scenes slowed 5x: four-pair 4.4s, gold dims 2.28s (crop weight text), silver dims 3.36s (crop), box 0s, ceramic 1.2s"
    }
   ],
   "01": [
@@ -104,6 +114,7 @@
   "2026-12-21: loader 7485373 saved ig_reel/fb_reel records without video_url and title; always read back and repair with data_store_record_update.",
   "2026-12-21: align.py word times were up to ~1 s off for clip 10; the ElevenLabs run status returns exact word timings ('words'), use those.",
   "2026-12-22: 01 clips have burned-in TikTok captions (cropped below them / used text-free parts); 60745a cuts to a guy in a logo shirt at ~8.8 s, avoid. 03 clip: crop y>=300 to hide a butterfly necklace that isn't sold; avoid 7-11 s. faster-whisper can't download models (huggingface CDN blocked); CJ audio here was music/near-silent, so AI voice was used.",
-  "2026-12-26: repo clone was on a detached HEAD; check `git status -sb` shows main before committing. ElevenLabs answered 'free generations busy', so 09 v2 is music-only (no captions)."
+  "2026-12-26: repo clone was on a detached HEAD; check `git status -sb` shows main before committing. ElevenLabs answered 'free generations busy', so 09 v2 is music-only (no captions).",
+  "2026-12-27: clip 10 is a 5.4 s slideshow of 5 stills; v2 cut each scene and slowed it 5x (minterpolate blend) in scratch files. Clone was on detached HEAD again; checked out main."
  ]
 }
