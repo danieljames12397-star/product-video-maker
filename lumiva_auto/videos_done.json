@@ -95,6 +95,17 @@
     "hook": "Wear your initial (or theirs)",
     "first_post": "2026-12-23",
     "next_version_not_before": "2026-12-28"
+   },
+   {
+    "date": "2026-12-28",
+    "video": "assets/videos/lumiva/clip-01-2026-12-28.mp4",
+    "voice": null,
+    "track": 0,
+    "hook": "Gift idea: their first letter, in gold",
+    "first_post": "2026-12-30",
+    "next_version_not_before": "2027-01-04",
+    "segments": "60745a 6.75-8.75 (zip close-up) + 2.2-5.2 + 0-2 (crop y>=440), 906e15 8.6-11.6 + 15-19.5",
+    "note": "music-only: ElevenLabs free generations busy, take did not start (not charged)"
    }
   ],
   "03": [
@@ -115,6 +126,7 @@
   "2026-12-21: align.py word times were up to ~1 s off for clip 10; the ElevenLabs run status returns exact word timings ('words'), use those.",
   "2026-12-22: 01 clips have burned-in TikTok captions (cropped below them / used text-free parts); 60745a cuts to a guy in a logo shirt at ~8.8 s, avoid. 03 clip: crop y>=300 to hide a butterfly necklace that isn't sold; avoid 7-11 s. faster-whisper can't download models (huggingface CDN blocked); CJ audio here was music/near-silent, so AI voice was used.",
   "2026-12-26: repo clone was on a detached HEAD; check `git status -sb` shows main before committing. ElevenLabs answered 'free generations busy', so 09 v2 is music-only (no captions).",
-  "2026-12-27: clip 10 is a 5.4 s slideshow of 5 stills; v2 cut each scene and slowed it 5x (minterpolate blend) in scratch files. Clone was on detached HEAD again; checked out main."
+  "2026-12-27: clip 10 is a 5.4 s slideshow of 5 stills; v2 cut each scene and slowed it 5x (minterpolate blend) in scratch files. Clone was on detached HEAD again; checked out main.",
+  "2026-12-28: Loader 7485373 needs path '<commit sha>/queue/...' (plain path gives Not Found). Reels again saved without video_url/title; repaired. New product 24 Birthstone Ring: CJ has no videos, no photos in assets/lumiva/src yet."
  ]
 }
