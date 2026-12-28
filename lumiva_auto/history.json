@@ -58,7 +58,7 @@
   {
    "key": "w4",
    "p": "10",
-   "date": "2026-12-26"
+   "date": "2027-01-09"
   },
   {
    "key": "w5",
@@ -356,6 +356,118 @@
    "key": "w1-zpin3",
    "p": "05",
    "when": "2027-01-04T18:00:00Z"
+  },
+  {
+   "key": "z0105-p01",
+   "p": "08",
+   "when": "2027-01-05T13:00:00Z",
+   "photo": "c2",
+   "style": "C",
+   "pin_title": "Gold Zodiac Necklace Birthday Gift for Her, Dainty Star Sign Pendant"
+  },
+  {
+   "key": "z0105-p02",
+   "p": "18",
+   "when": "2027-01-05T18:00:00Z",
+   "photo": "c1",
+   "style": "A",
+   "pin_title": "Double Layer Gold Heart Necklace, Pre-Layered Everyday Necklace Gift for Her"
+  },
+  {
+   "key": "z0105-p03",
+   "p": "02",
+   "when": "2027-01-06T13:00:00Z",
+   "photo": "c2",
+   "style": "B",
+   "pin_title": "Dainty Gold Infinity Bracelet and Necklace Set, Friendship Gift for Her"
+  },
+  {
+   "key": "z0105-p04",
+   "p": "12",
+   "when": "2027-01-06T18:00:00Z",
+   "photo": "c3",
+   "style": "A",
+   "pin_title": "Gold Layered Necklace Outfit Ideas, 3 Chain Paperclip Necklace Set"
+  },
+  {
+   "key": "z0105-p05",
+   "p": "19",
+   "when": "2027-01-07T13:00:00Z",
+   "photo": "c1",
+   "style": "B",
+   "pin_title": "Small Gold Huggie Hoop Earrings with Zircon, Everyday Sparkly Hoops"
+  },
+  {
+   "key": "z0105-p06",
+   "p": "16",
+   "when": "2027-01-07T18:00:00Z",
+   "photo": "c5",
+   "style": "A",
+   "pin_title": "Gold Bow Stud Earrings, Cute Bow Earrings Outfit Idea, Gift Under $20"
+  },
+  {
+   "key": "z0105-p07",
+   "p": "03",
+   "when": "2027-01-08T13:00:00Z",
+   "photo": "c4",
+   "style": "A",
+   "pin_title": "White Daisy Bracelet and Necklace, Gold Flower Jewelry Gift for Her"
+  },
+  {
+   "key": "z0105-p08",
+   "p": "07",
+   "when": "2027-01-08T18:00:00Z",
+   "photo": "c5",
+   "style": "A",
+   "pin_title": "Dainty Gold Halo Solitaire Ring, Everyday Sparkle Ring Gift for Her"
+  },
+  {
+   "key": "z0105-p09",
+   "p": "06",
+   "when": "2027-01-09T13:00:00Z",
+   "photo": "c2",
+   "style": "A",
+   "pin_title": "Double Layer Gold Zircon Bracelet, Sparkly Bracelet Stack Gift for Her"
+  },
+  {
+   "key": "z0105-p10",
+   "p": "15",
+   "when": "2027-01-09T18:00:00Z",
+   "photo": "c1",
+   "style": "C",
+   "pin_title": "Dainty Pearl Bracelet on Gold Chain, Pearl Necklace Gift for Her Under $20"
+  },
+  {
+   "key": "z0105-p11",
+   "p": "14",
+   "when": "2027-01-10T13:00:00Z",
+   "photo": "c2",
+   "style": "B",
+   "pin_title": "Gold North Star Signet Ring, Adjustable Statement Ring Gift Under $20"
+  },
+  {
+   "key": "z0105-p12",
+   "p": "17",
+   "when": "2027-01-10T18:00:00Z",
+   "photo": "c3",
+   "style": "A",
+   "pin_title": "Dainty Rose Gold Y Necklace with Crystal Drop, Minimalist Necklace Gift"
+  },
+  {
+   "key": "z0105-p13",
+   "p": "10",
+   "when": "2027-01-11T13:00:00Z",
+   "photo": "c2",
+   "style": "B",
+   "pin_title": "Chunky Gold Teardrop Earrings, Statement Drop Earrings Outfit Ideas"
+  },
+  {
+   "key": "z0105-p14",
+   "p": "04",
+   "when": "2027-01-11T18:00:00Z",
+   "photo": "c6",
+   "style": "C",
+   "pin_title": "Gold Spiral Earrings, Sculptural Statement Stud Earrings Gift Under $20"
   }
  ],
  "note": "Past Lumiva posts/pins. build/record add to this. p08 (Zodiac) failed on 2026-11-30 and was reposted; p18 last posted at launch (Nov)."
