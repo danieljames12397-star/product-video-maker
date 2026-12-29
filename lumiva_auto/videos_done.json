@@ -117,6 +117,16 @@
     "hook": "Two layers of shell daisies",
     "first_post": "2026-12-24",
     "next_version_not_before": "2026-12-29"
+   },
+   {
+    "date": "2026-12-29",
+    "video": "assets/videos/lumiva/clip-03-2026-12-29.mp4",
+    "voice": "Emma",
+    "track": 2,
+    "hook": "Little shell daisies, layered in gold",
+    "first_post": "2026-12-31",
+    "next_version_not_before": "2027-01-05",
+    "segments": "b0e5e1 21-25.5, 3-7, 15-19, 12-15, 0.3-3.8 (crop y>=300)"
    }
   ]
  },
@@ -127,6 +137,7 @@
   "2026-12-22: 01 clips have burned-in TikTok captions (cropped below them / used text-free parts); 60745a cuts to a guy in a logo shirt at ~8.8 s, avoid. 03 clip: crop y>=300 to hide a butterfly necklace that isn't sold; avoid 7-11 s. faster-whisper can't download models (huggingface CDN blocked); CJ audio here was music/near-silent, so AI voice was used.",
   "2026-12-26: repo clone was on a detached HEAD; check `git status -sb` shows main before committing. ElevenLabs answered 'free generations busy', so 09 v2 is music-only (no captions).",
   "2026-12-27: clip 10 is a 5.4 s slideshow of 5 stills; v2 cut each scene and slowed it 5x (minterpolate blend) in scratch files. Clone was on detached HEAD again; checked out main.",
-  "2026-12-28: Loader 7485373 needs path '<commit sha>/queue/...' (plain path gives Not Found). Reels again saved without video_url/title; repaired. New product 24 Birthstone Ring: CJ has no videos, no photos in assets/lumiva/src yet."
+  "2026-12-28: Loader 7485373 needs path '<commit sha>/queue/...' (plain path gives Not Found). Reels again saved without video_url/title; repaired. New product 24 Birthstone Ring: CJ has no videos, no photos in assets/lumiva/src yet.",
+  "2026-12-29: no new Square products. 03 v2 made (Emma, ElevenLabs word timings). Reels again saved without video_url/title; repaired."
  ]
 }
