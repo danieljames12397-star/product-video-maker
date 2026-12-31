@@ -104,6 +104,55 @@
    "key": "p23-valentine",
    "p": "23",
    "date": "2027-01-08"
+  },
+  {
+   "key": "a0110",
+   "p": "18",
+   "date": "2027-01-10",
+   "hook": "The layered necklace look in one clasp.",
+   "cover": "c1"
+  },
+  {
+   "key": "b0111",
+   "p": "05",
+   "date": "2027-01-11",
+   "hook": "Plain sweater? Fix it from the ears up.",
+   "cover": "c4"
+  },
+  {
+   "key": "c0112",
+   "p": "08",
+   "date": "2027-01-12",
+   "hook": "Birthday coming up? Start with their sign.",
+   "cover": "c2"
+  },
+  {
+   "key": "d0113",
+   "p": "12",
+   "date": "2027-01-13",
+   "hook": "Three chains, zero tangles this morning.",
+   "cover": "c2"
+  },
+  {
+   "key": "e0114",
+   "p": "02",
+   "date": "2027-01-14",
+   "hook": "Matching gift for your best friend?",
+   "cover": "c2"
+  },
+  {
+   "key": "f0115",
+   "p": "07",
+   "date": "2027-01-15",
+   "hook": "Treat yourself to the ring this year.",
+   "cover": "c5"
+  },
+  {
+   "key": "g0116",
+   "p": "15",
+   "date": "2027-01-16",
+   "hook": "Pearls that work with jeans.",
+   "cover": "c1"
   }
  ],
  "pins": [
@@ -468,6 +517,118 @@
    "photo": "c6",
    "style": "C",
    "pin_title": "Gold Spiral Earrings, Sculptural Statement Stud Earrings Gift Under $20"
+  },
+  {
+   "key": "a0110-p01",
+   "p": "01",
+   "when": "2027-01-12T13:00:00Z",
+   "photo": "c4",
+   "style": "C",
+   "pin_title": "Gold Initial Necklace, Personalized Letter Pendant Gift for Her Under $20"
+  },
+  {
+   "key": "a0110-p02",
+   "p": "11",
+   "when": "2027-01-12T18:00:00Z",
+   "photo": "c1",
+   "style": "A",
+   "pin_title": "Gold Bangle Bracelet Stack, Polished Buckle Bangle Everyday Gold Jewelry"
+  },
+  {
+   "key": "a0110-p03",
+   "p": "05",
+   "when": "2027-01-13T13:00:00Z",
+   "photo": "c1",
+   "style": "B",
+   "pin_title": "Chunky Gold Statement Earrings, Hammered Half Moon Studs Outfit Ideas"
+  },
+  {
+   "key": "a0110-p04",
+   "p": "09",
+   "when": "2027-01-13T18:00:00Z",
+   "photo": "c4",
+   "style": "A",
+   "pin_title": "Gold Starfish Earrings, Beach Style Stud Earrings Gift for Her"
+  },
+  {
+   "key": "a0110-p05",
+   "p": "13",
+   "when": "2027-01-14T13:00:00Z",
+   "photo": "c3",
+   "style": "A",
+   "pin_title": "Dainty Double Layer Gold Anklet, Vacation Jewelry Ideas"
+  },
+  {
+   "key": "a0110-p06",
+   "p": "08",
+   "when": "2027-01-14T18:00:00Z",
+   "photo": "c1",
+   "style": "A",
+   "pin_title": "Zodiac Necklace Gift, Dainty Gold Star Sign Pendant for Her Birthday"
+  },
+  {
+   "key": "a0110-p07",
+   "p": "18",
+   "when": "2027-01-15T13:00:00Z",
+   "photo": "c4",
+   "style": "B",
+   "pin_title": "Gold Heart Chain Necklace, Pre-Layered Necklace Stack Gift for Her"
+  },
+  {
+   "key": "a0110-p08",
+   "p": "02",
+   "when": "2027-01-15T18:00:00Z",
+   "photo": "c4",
+   "style": "C",
+   "pin_title": "Dainty Gold Infinity Bracelet, Best Friend Gift Idea Under $20"
+  },
+  {
+   "key": "a0110-p09",
+   "p": "12",
+   "when": "2027-01-16T13:00:00Z",
+   "photo": "c5",
+   "style": "A",
+   "pin_title": "Layered Gold Necklace Set, 3 Chain Paperclip Necklace Stack Outfit Ideas"
+  },
+  {
+   "key": "a0110-p10",
+   "p": "16",
+   "when": "2027-01-16T18:00:00Z",
+   "photo": "c2",
+   "style": "B",
+   "pin_title": "Gold Bow Earrings, Coquette Style Bow Stud Earrings Gift Under $20"
+  },
+  {
+   "key": "a0110-p11",
+   "p": "19",
+   "when": "2027-01-17T13:00:00Z",
+   "photo": "c2",
+   "style": "A",
+   "pin_title": "Gold Huggie Hoop Earrings with Sparkle, Everyday Earring Stack Ideas"
+  },
+  {
+   "key": "a0110-p12",
+   "p": "03",
+   "when": "2027-01-17T18:00:00Z",
+   "photo": "c2",
+   "style": "A",
+   "pin_title": "Daisy Shell Necklace in Gold, Cute Flower Jewelry Gift for Her"
+  },
+  {
+   "key": "a0110-p13",
+   "p": "07",
+   "when": "2027-01-18T13:00:00Z",
+   "photo": "s22",
+   "style": "C",
+   "pin_title": "Dainty Gold Halo Ring, Everyday Sparkle Stacking Ring Gift for Her"
+  },
+  {
+   "key": "a0110-p14",
+   "p": "06",
+   "when": "2027-01-18T18:00:00Z",
+   "photo": "c4",
+   "style": "A",
+   "pin_title": "Double Row Gold Zircon Bracelet, Sparkly Tennis Style Bracelet Gift"
   }
  ],
  "note": "Past Lumiva posts/pins. build/record add to this. p08 (Zodiac) failed on 2026-11-30 and was reposted; p18 last posted at launch (Nov)."
