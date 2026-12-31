@@ -1,0 +1,665 @@
+{
+ "batch": "2027-01-10",
+ "tiktok_mode": "video",
+ "posts": [
+  {
+   "key": "a0110",
+   "p": "18",
+   "date": "2027-01-10",
+   "hook": "The layered necklace look in one clasp.",
+   "desc": "Tiny gold hearts and a sleek snake chain, pre-layered in one piece so it never tangles.",
+   "bullets": [
+    "18K gold plated stainless steel",
+    "37 cm and 41 cm + 5 cm extender",
+    "No green skin"
+   ],
+   "price": "About $21",
+   "name": "Double-Layer Heart Chain Necklace",
+   "sub": "Heart links + snake chain",
+   "cover": "c1",
+   "slides": [
+    [
+     "c2",
+     "Two layers, one piece"
+    ],
+    [
+     "c4",
+     "Tiny gold hearts"
+    ],
+    [
+     "c1",
+     "",
+     {
+      "zoom": [
+       0.5,
+       0.45,
+       1.6
+      ]
+     }
+    ],
+    [
+     "c2",
+     "",
+     {
+      "zoom": [
+       0.5,
+       0.55,
+       1.7
+      ]
+     }
+    ],
+    [
+     "c4",
+     "Sleek snake chain",
+     {
+      "zoom": [
+       0.5,
+       0.5,
+       1.5
+      ]
+     }
+    ],
+    [
+     "c1",
+     "Waterproof stainless steel"
+    ],
+    [
+     "c4",
+     ""
+    ],
+    [
+     "c2",
+     "Gift idea for her"
+    ]
+   ],
+   "end": "c1"
+  },
+  {
+   "key": "b0111",
+   "p": "05",
+   "date": "2027-01-11",
+   "hook": "Plain sweater? Fix it from the ears up.",
+   "desc": "Sculpted liquid-gold studs in two styles: a hammered half-moon or a soft wavy square. Bold but lightweight.",
+   "bullets": [
+    "18K gold plated stainless steel",
+    "Half-Moon about 3.8 × 2.1 cm",
+    "Wavy Square about 3.4 × 3.0 cm"
+   ],
+   "price": "About $15",
+   "name": "Sculpted Gold Statement Earrings",
+   "sub": "Half-Moon or Wavy Square",
+   "cover": "c4",
+   "slides": [
+    [
+     "c1",
+     "A: Half-Moon"
+    ],
+    [
+     "c2",
+     "B: Wavy Square"
+    ],
+    [
+     "c3",
+     "Hammered texture",
+     {
+      "zoom": [
+       0.5,
+       0.5,
+       1.5
+      ]
+     }
+    ],
+    [
+     "c5",
+     ""
+    ],
+    [
+     "c6",
+     "Size guide"
+    ],
+    [
+     "c1",
+     "",
+     {
+      "zoom": [
+       0.45,
+       0.5,
+       1.6
+      ]
+     }
+    ],
+    [
+     "c3",
+     "Which one is you?"
+    ],
+    [
+     "c4",
+     "Waterproof stainless steel"
+    ]
+   ],
+   "end": "c5"
+  },
+  {
+   "key": "c0112",
+   "p": "08",
+   "date": "2027-01-12",
+   "hook": "Birthday coming up? Start with their sign.",
+   "desc": "A dainty gold zodiac symbol on a fine chain. Wear your own sign or gift theirs.",
+   "bullets": [
+    "All 12 signs to choose from",
+    "Pendant about 1.1 cm",
+    "45 cm chain + 5 cm extender"
+   ],
+   "price": "About $15",
+   "name": "Zodiac Sign Necklace",
+   "sub": "All 12 star signs",
+   "cover": "c2",
+   "slides": [
+    [
+     "c1",
+     "All 12 signs"
+    ],
+    [
+     "c3",
+     "Aries"
+    ],
+    [
+     "c4",
+     "Gemini"
+    ],
+    [
+     "c5",
+     "Cancer"
+    ],
+    [
+     "c6",
+     "Virgo"
+    ],
+    [
+     "c2",
+     "Dainty on the neck",
+     {
+      "zoom": [
+       0.5,
+       0.55,
+       1.6
+      ]
+     }
+    ],
+    [
+     "c1",
+     "",
+     {
+      "zoom": [
+       0.5,
+       0.5,
+       1.5
+      ]
+     }
+    ],
+    [
+     "c1",
+     "Which sign are you? Comment below"
+    ]
+   ],
+   "end": "c2"
+  },
+  {
+   "key": "d0113",
+   "p": "12",
+   "date": "2027-01-13",
+   "hook": "Three chains, zero tangles this morning.",
+   "desc": "Paperclip, box and fine link chains. Wear them together for an instant stack or split them up.",
+   "bullets": [
+    "Set of 3 necklaces",
+    "Gold plated stainless steel",
+    "Adjustable with extender chain"
+   ],
+   "price": "About $18",
+   "name": "Layered Paperclip Necklace Set",
+   "sub": "Set of 3 gold chains",
+   "cover": "c2",
+   "slides": [
+    [
+     "c1",
+     "Paperclip, box, fine link"
+    ],
+    [
+     "c5",
+     "Worn as a stack"
+    ],
+    [
+     "c4",
+     "All three together"
+    ],
+    [
+     "c3",
+     ""
+    ],
+    [
+     "c5",
+     "",
+     {
+      "zoom": [
+       0.5,
+       0.55,
+       1.6
+      ]
+     }
+    ],
+    [
+     "c1",
+     "Paperclip chain",
+     {
+      "zoom": [
+       0.5,
+       0.6,
+       1.7
+      ]
+     }
+    ],
+    [
+     "c2",
+     "Office to dinner"
+    ],
+    [
+     "c4",
+     "Waterproof stainless steel"
+    ]
+   ],
+   "end": "c3"
+  },
+  {
+   "key": "e0114",
+   "p": "02",
+   "date": "2027-01-14",
+   "hook": "Matching gift for your best friend?",
+   "desc": "Tiny infinity links on a fine 18K gold chain. Get the bracelet, the necklace or the set.",
+   "bullets": [
+    "18K gold plated stainless steel",
+    "Bracelet 17 cm + 4 cm extender",
+    "Necklace 42 cm + 5 cm extender"
+   ],
+   "price": "About $15–31",
+   "name": "Infinity Bracelet & Necklace",
+   "sub": "Bracelet, necklace or the set",
+   "cover": "c2",
+   "slides": [
+    [
+     "c1",
+     "3 infinity links"
+    ],
+    [
+     "c4",
+     "Dainty on the wrist"
+    ],
+    [
+     "c3",
+     ""
+    ],
+    [
+     "c1",
+     "",
+     {
+      "zoom": [
+       0.5,
+       0.55,
+       1.6
+      ]
+     }
+    ],
+    [
+     "c2",
+     "Everyday gold"
+    ],
+    [
+     "c4",
+     "",
+     {
+      "zoom": [
+       0.5,
+       0.5,
+       1.5
+      ]
+     }
+    ],
+    [
+     "c3",
+     "No green skin"
+    ],
+    [
+     "c2",
+     "Tag your best friend"
+    ]
+   ],
+   "end": "c4"
+  },
+  {
+   "key": "f0115",
+   "p": "07",
+   "date": "2027-01-15",
+   "hook": "Treat yourself to the ring this year.",
+   "desc": "A sparkling centre stone circled by a halo of tiny stones on a slim gold band.",
+   "bullets": [
+    "925 sterling silver, 18K gold plated",
+    "US sizes 6, 7 and 8",
+    "Stackable everyday ring"
+   ],
+   "price": "About $31",
+   "name": "Halo Solitaire Ring",
+   "sub": "US sizes 6, 7, 8",
+   "cover": "c5",
+   "slides": [
+    [
+     "c5",
+     "Halo of tiny stones"
+    ],
+    [
+     "c1",
+     "Slim gold band"
+    ],
+    [
+     "s22",
+     "",
+     {
+      "zoom": [
+       0.58,
+       0.72,
+       1.7
+      ]
+     }
+    ],
+    [
+     "c5",
+     "",
+     {
+      "zoom": [
+       0.5,
+       0.45,
+       1.5
+      ]
+     }
+    ],
+    [
+     "c1",
+     "",
+     {
+      "zoom": [
+       0.5,
+       0.5,
+       1.6
+      ]
+     }
+    ],
+    [
+     "s22",
+     "Everyday sparkle"
+    ],
+    [
+     "c5",
+     "Sizes 6, 7, 8"
+    ],
+    [
+     "c1",
+     "A gift for you"
+    ]
+   ],
+   "end": "s22"
+  },
+  {
+   "key": "g0116",
+   "p": "15",
+   "date": "2027-01-16",
+   "hook": "Pearls that work with jeans.",
+   "desc": "Little pearl beads on a fine gold chain. Choose the bracelet, the necklace or the matching set.",
+   "bullets": [
+    "18K gold plated stainless steel, pearl beads",
+    "Necklace about 40 cm + 5 cm extender",
+    "Bracelet about 16.5 cm + 5 cm extender"
+   ],
+   "price": "About $18–31",
+   "name": "Pearl & Gold Chain",
+   "sub": "Bracelet, necklace or the set",
+   "cover": "c1",
+   "slides": [
+    [
+     "c2",
+     "Bracelet + necklace"
+    ],
+    [
+     "c1",
+     "Little pearl beads",
+     {
+      "zoom": [
+       0.55,
+       0.55,
+       1.6
+      ]
+     }
+    ],
+    [
+     "c2",
+     "",
+     {
+      "zoom": [
+       0.5,
+       0.6,
+       1.6
+      ]
+     }
+    ],
+    [
+     "c1",
+     ""
+    ],
+    [
+     "c2",
+     "Fine gold chain",
+     {
+      "zoom": [
+       0.45,
+       0.4,
+       1.5
+      ]
+     }
+    ],
+    [
+     "c1",
+     "Waterproof stainless steel",
+     {
+      "zoom": [
+       0.4,
+       0.45,
+       1.4
+      ]
+     }
+    ],
+    [
+     "c2",
+     "Buy one or the set"
+    ],
+    [
+     "c1",
+     "Gift idea for her"
+    ]
+   ],
+   "end": "c2"
+  }
+ ],
+ "pins": [
+  {
+   "key": "a0110-p01",
+   "p": "01",
+   "when": "2027-01-12T13:00:00Z",
+   "style": "C",
+   "photo": "c4",
+   "title": "Initial Pendant Necklace",
+   "sub": "Letters A to Z",
+   "price": "About $15",
+   "top": "Personal gift under $20",
+   "pin_title": "Gold Initial Necklace, Personalized Letter Pendant Gift for Her Under $20",
+   "keywords": "initial necklace gift, personalized necklace, letter pendant, gift for her"
+  },
+  {
+   "key": "a0110-p02",
+   "p": "11",
+   "when": "2027-01-12T18:00:00Z",
+   "style": "A",
+   "photo": "c1",
+   "title": "Buckle Bangle Bracelet",
+   "sub": "4 mm, 6 mm or 8 mm",
+   "price": "About $18–21",
+   "pin_title": "Gold Bangle Bracelet Stack, Polished Buckle Bangle Everyday Gold Jewelry",
+   "keywords": "gold bangle stack, bracelet stack ideas, everyday gold jewelry, minimalist bangle"
+  },
+  {
+   "key": "a0110-p03",
+   "p": "05",
+   "when": "2027-01-13T13:00:00Z",
+   "style": "B",
+   "photo": "c1",
+   "photo2": "c2",
+   "title": "Sculpted Statement Earrings",
+   "sub": "Half-Moon or Wavy Square",
+   "price": "About $15",
+   "pin_title": "Chunky Gold Statement Earrings, Hammered Half Moon Studs Outfit Ideas",
+   "keywords": "statement earrings, chunky gold earrings, earring outfit ideas, gold stud earrings"
+  },
+  {
+   "key": "a0110-p04",
+   "p": "09",
+   "when": "2027-01-13T18:00:00Z",
+   "style": "A",
+   "photo": "c4",
+   "title": "Starfish Earrings",
+   "sub": "Textured gold studs",
+   "price": "About $18",
+   "pin_title": "Gold Starfish Earrings, Beach Style Stud Earrings Gift for Her",
+   "keywords": "starfish earrings, beach jewelry, coastal style earrings, gift for her"
+  },
+  {
+   "key": "a0110-p05",
+   "p": "13",
+   "when": "2027-01-14T13:00:00Z",
+   "style": "A",
+   "photo": "c3",
+   "title": "Double-Layer Gold Anklet",
+   "sub": "Two chains in one piece",
+   "price": "About $15",
+   "pin_title": "Dainty Double Layer Gold Anklet, Vacation Jewelry Ideas",
+   "keywords": "gold anklet, layered anklet, vacation jewelry, dainty gold jewelry"
+  },
+  {
+   "key": "a0110-p06",
+   "p": "08",
+   "when": "2027-01-14T18:00:00Z",
+   "style": "A",
+   "photo": "c1",
+   "title": "Zodiac Sign Necklace",
+   "sub": "All 12 star signs",
+   "price": "About $15",
+   "pin_title": "Zodiac Necklace Gift, Dainty Gold Star Sign Pendant for Her Birthday",
+   "keywords": "zodiac necklace, star sign gift, birthday gift for her, astrology jewelry"
+  },
+  {
+   "key": "a0110-p07",
+   "p": "18",
+   "when": "2027-01-15T13:00:00Z",
+   "style": "B",
+   "photo": "c4",
+   "photo2": "c2",
+   "title": "Heart Chain Layered Necklace",
+   "sub": "Heart links + snake chain",
+   "price": "About $21",
+   "pin_title": "Gold Heart Chain Necklace, Pre-Layered Necklace Stack Gift for Her",
+   "keywords": "heart necklace, layered gold necklace, necklace stack, gift for her"
+  },
+  {
+   "key": "a0110-p08",
+   "p": "02",
+   "when": "2027-01-15T18:00:00Z",
+   "style": "C",
+   "photo": "c4",
+   "title": "Infinity Bracelet",
+   "sub": "Bracelet, necklace or the set",
+   "price": "From about $15",
+   "top": "Best friend gift idea",
+   "pin_title": "Dainty Gold Infinity Bracelet, Best Friend Gift Idea Under $20",
+   "keywords": "infinity bracelet, best friend gift, friendship bracelet, dainty gold bracelet"
+  },
+  {
+   "key": "a0110-p09",
+   "p": "12",
+   "when": "2027-01-16T13:00:00Z",
+   "style": "A",
+   "photo": "c5",
+   "title": "3-Chain Layered Necklace Set",
+   "sub": "Wear together or split up",
+   "price": "About $18",
+   "pin_title": "Layered Gold Necklace Set, 3 Chain Paperclip Necklace Stack Outfit Ideas",
+   "keywords": "layered necklace set, paperclip necklace, necklace stack outfit, gold necklaces"
+  },
+  {
+   "key": "a0110-p10",
+   "p": "16",
+   "when": "2027-01-16T18:00:00Z",
+   "style": "B",
+   "photo": "c2",
+   "photo2": "c4",
+   "title": "Gold Bow Stud Earrings",
+   "sub": "Glossy sculpted bows",
+   "price": "About $15",
+   "pin_title": "Gold Bow Earrings, Coquette Style Bow Stud Earrings Gift Under $20",
+   "keywords": "bow earrings, coquette jewelry, gold bow studs, gift under 20"
+  },
+  {
+   "key": "a0110-p11",
+   "p": "19",
+   "when": "2027-01-17T13:00:00Z",
+   "style": "A",
+   "photo": "c2",
+   "title": "Maya Huggie Hoops",
+   "sub": "Gold with a row of zircon",
+   "price": "About $18",
+   "pin_title": "Gold Huggie Hoop Earrings with Sparkle, Everyday Earring Stack Ideas",
+   "keywords": "huggie hoops, gold hoop earrings, earring stack, everyday earrings"
+  },
+  {
+   "key": "a0110-p12",
+   "p": "03",
+   "when": "2027-01-17T18:00:00Z",
+   "style": "A",
+   "photo": "c2",
+   "title": "Daisy Shell Collection",
+   "sub": "Necklace, bracelet & earrings",
+   "price": "About $15–37",
+   "pin_title": "Daisy Shell Necklace in Gold, Cute Flower Jewelry Gift for Her",
+   "keywords": "daisy necklace, flower jewelry, shell jewelry, gift for her"
+  },
+  {
+   "key": "a0110-p13",
+   "p": "07",
+   "when": "2027-01-18T13:00:00Z",
+   "style": "C",
+   "photo": "s22",
+   "title": "Halo Solitaire Ring",
+   "sub": "US sizes 6, 7, 8",
+   "price": "About $31",
+   "top": "Treat yourself",
+   "pin_title": "Dainty Gold Halo Ring, Everyday Sparkle Stacking Ring Gift for Her",
+   "keywords": "halo ring, gold stacking ring, dainty ring, gift for her"
+  },
+  {
+   "key": "a0110-p14",
+   "p": "06",
+   "when": "2027-01-18T18:00:00Z",
+   "style": "A",
+   "photo": "c4",
+   "title": "Double-Layer Zircon Bracelet",
+   "sub": "Two rows of sparkle",
+   "price": "About $21",
+   "pin_title": "Double Row Gold Zircon Bracelet, Sparkly Tennis Style Bracelet Gift",
+   "keywords": "sparkly bracelet, gold zircon bracelet, tennis style bracelet, gift for her"
+  }
+ ]
+}
