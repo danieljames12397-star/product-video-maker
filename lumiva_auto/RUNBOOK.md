@@ -1,6 +1,6 @@
 # Lumiva auto-posting runbook (followed by the scheduled task, twice a week)
 
-Goal: Lumiva Jewelry (Square shop lumiva-jewelry.square.site) always has posts scheduled at least 10 days ahead, with no failed posts left unfixed, without the owner having to ask or check.
+Goal: Lumiva Jewelry (Square shop lumiva-jewelry.square.site) always has posts scheduled at least 10 days ahead **on each network separately** (Facebook, Instagram, TikTok, Threads, and Pinterest on its own count; pins never count for the other four), with no failed posts left unfixed, without the owner having to ask or check.
 The owner (Promise) talks in English. He does not want to be asked questions by this task: decide, fix, and report.
 
 ## Daily output this keeps up
@@ -22,12 +22,15 @@ The owner (Promise) talks in English. He does not want to be asked questions by 
    - "rejecting public photo posts" (TikTok): rebuild as a video: `python3 lumiva_auto/slideshow.py assets/lumiva/<key> assets/videos/lumiva/<key>.mp4`, push, then POST a new Zernio post (same content, video mediaItem, tiktokSettings without autoAddMusic/photoCoverIndex, scheduledFor = next free 08:00 or 20:00 JST within 2 days, never the same product twice in a day on that account), via 7514917 method post to `https://zernio.com/api/v1/posts`.
    - BASE (Deco Dwelling shop, decodwelling.base.shop links) TikTok photo posts that failed with the public-photo rejection: the owner chose to keep BASE as photo posts. Retry each once with `POST https://zernio.com/api/v1/posts/<id>/retry` if it failed less than 4 days ago. If TikTok still rejects it, leave it and only count it in the report ("TikTok still rejecting photo posts: N BASE posts waiting"). Never convert BASE posts to video. Etsy (etsy.com links) failed photo posts: rebuild as a video with `python3 lumiva_auto/slideshow.py --files <out.mp4> <n> <slide images...>` and re-create the post like the Lumiva case above.
    - Anything else: try `POST https://zernio.com/api/v1/posts/<id>/retry` once; if it fails again, fix the cause (image URL, title length, etc.) and re-create it.
-2. Post Queue errors: list records (data_store_record_list, all pages, save to files) and run `python3 lumiva_auto/status.py <pages...>`. For each `ERROR` (status `error` or `error_alerted`) from the last 10 days: fix the cause if visible in `result`, then requeue a copy with key `<old key>-r1` (status pending, publish_at = next 10:00 JST that has no post of that product) through a small queue file and the Loader.
+2. Post Queue errors: list records (data_store_record_list, ALL pages: offset 0, 50, 100 ... up to `total`; save to files) and run `python3 lumiva_auto/status.py <pages...>`. For each `ERROR` (status `error` or `error_alerted`) from the last 10 days: fix the cause if visible in `result`, then requeue a copy with key `<old key>-r1` (status pending, publish_at = next 10:00 JST that has no post of that product) through a small queue file and the Loader.
 3. Check that 6949302 ran successfully in the last 2 hours of due posts (scenario_execution_list); if it errored, inspect and fix.
 
 ### 2. Is a new batch needed?
-From `status.py` output and the Zernio scheduled list (`posts?status=scheduled&platform=pinterest&limit=100`, count Lumiva pins per day by the lumiva link):
-- If the last scheduled Lumiva carousel is less than 10 days away, build the next 7 days of carousels.
+Check each network on its own. `status.py` prints one line each for Facebook, Instagram, TikTok and Threads, with the number of waiting Lumiva posts on each of the next 10 days (JST) and the days that are MISSING. Count pins from the Zernio scheduled list (`posts?status=scheduled&platform=pinterest&limit=100`, Lumiva pins per day by the lumiva link).
+- `status.py` says INCOMPLETE: load the missing pages and run it again. Never decide from some of the pages. Moved or edited posts keep their old place in the store, so the newest pages alone make a full week look empty (false alarm on 2027-01-01).
+- Every network says OK for all 10 days: no new carousels are needed. Pins, `skipped` records, errors, Etsy/BASE posts and TikTok @success_fuel_drive posts do not count (`status.py` already leaves them out).
+- Days at the end are MISSING on all four networks: build the next 7 days of carousels, starting on the first missing day.
+- Only some networks or single days are MISSING: fill only those. Build that day's post, and before loading remove the records of networks that already have a post that day from the queue file. Never load a second 10:00 post for a network that has one.
 - If any of the next 10 days has fewer than 3 Lumiva pins, fill the next 7 days up to 3 a day.
 Otherwise skip to step 5.
 
@@ -45,6 +48,7 @@ Otherwise skip to step 5.
     "pins":[{"key":"a0109-p1","p":"05","when":"2027-01-09T04:30:00Z","style":"A","photo":"c3","title":"Chunky Gold Statement Earrings",
              "sub":"Half-Moon or Wavy Square","price":"About $15","pin_title":"SEO title, main keyword first, <=100 chars","keywords":"4 search phrases"}]}
    ```
+   - Optional per post: `"slot":"evening"` = an extra post on a day that already has its 10:00 one (Facebook, Instagram, Threads 18:30 JST, TikTok 21:00 JST; really sent from 19:05 JST). `"no_promo":true` = leave out the WELCOME10 line; use it when the product costs less than the code's minimum order of ¥4,960.
    - Keys must be new (letters/digits/hyphens); use the batch date in them.
    - Hooks: short, scroll-stopping, about the buyer (gift, outfit, season, a question to comment on). Each hook different from that product's earlier hooks in history.json.
    - Facts ONLY from catalog.json (size, material, options, price). Price as "About $X" (USD, from the listing description). Never claim: never fades / tarnish-free / real or solid gold / hypoallergenic / reviews / discounts / scarcity. build.py blocks the common ones.
@@ -56,7 +60,7 @@ Otherwise skip to step 5.
 1. `git add lumiva_auto assets/lumiva assets/pins assets/videos/lumiva queue && git commit && push`. Check every new image/video URL returns 200 (curl) before scheduling.
 2. Run 7485373 with `path` = `<commit sha>/queue/lumiva-auto-<batch>-posts.json`.
 3. Run 7514916 with `path` = `<commit sha>/queue/lumiva-auto-<batch>-pins.json`.
-4. Verify: read the new records back (last pages of the data store) and compare with the queue files (every post record present, status pending, same publish_at; every pin status "zernio" with a "201 <id>" result). Re-run or fix anything missing. If the Loader fails with OutOfSpaceError, raise the data store size and run again.
+4. Verify: read the new records back (last pages of the data store) and compare with the queue files (every post record present, status pending, same publish_at; every pin status "zernio" with a "201 <id>" result). Then run `status.py` on all pages again: each of the four networks must show the new days filled. Re-run or fix anything missing. If the Loader fails with OutOfSpaceError, raise the data store size and run again.
 5. `python3 lumiva_auto/record.py lumiva_auto/plans/<batch>.json`, commit and push history.json.
 
 ### 5. Report

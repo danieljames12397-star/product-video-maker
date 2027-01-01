@@ -55,6 +55,9 @@ def main(path):
         if len(po['bullets']) != 3: fail(f'{k}: needs 3 bullets')
         c = CAT[p]
         t = D.datetime.fromisoformat(po['date']).replace(hour=1, minute=0)  # 10:00 JST
+        evening = po.get('slot') == 'evening'  # extra post on a day that already has its 10:00 one
+        if evening: t = t.replace(hour=9, minute=30)  # 18:30 JST, sent by the 10:05Z check
+        promo.OFF = bool(po.get('no_promo'))  # e.g. product below the code's minimum order
         if t - D.timedelta(hours=4) < now + D.timedelta(hours=1): fail(f'{k}: date too soon / in the past')
         for f in ('hook', 'desc', 'name', 'sub', 'price'): check_text(f'{k}.{f}', po[f])
         for b in po['bullets']: check_text(f'{k}.bullet', b)
@@ -90,8 +93,9 @@ def main(path):
             ts = tk['tiktokSettings']; ts.pop('autoAddMusic', None); ts.pop('photoCoverIndex', None); ts['allowDuet'] = True; ts['allowStitch'] = True
         else:
             tk['mediaItems'] = [{'type': 'image', 'url': u} for u in U]
-        tk['scheduledFor'] = Z(t - D.timedelta(hours=2))
-        posts.append(dict(key=f'lumiva-{k}-tiktok', **mk('tiktok', '', '', tk, t - D.timedelta(hours=4))))
+        tt = t + D.timedelta(hours=2, minutes=30) if evening else t - D.timedelta(hours=2)  # 21:00 or 08:00 JST
+        tk['scheduledFor'] = Z(tt)
+        posts.append(dict(key=f'lumiva-{k}-tiktok', **mk('tiktok', '', '', tk, tt - D.timedelta(hours=2))))
     for pi in plan.get('pins', []):
         k, p = pi['key'], pi['p']
         if p not in CAT: fail(f'{k}: unknown product {p}')

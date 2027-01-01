@@ -1,0 +1,74 @@
+{
+ "batch": "2027-01-09r",
+ "tiktok_mode": "video",
+ "posts": [
+  {
+   "key": "r0109",
+   "p": "24",
+   "date": "2027-01-09",
+   "slot": "evening",
+   "no_promo": true,
+   "hook": "Which color is your birth month?",
+   "desc": "One smooth gold tone band, one rectangular zirconia in your month's color. August and November are not available at the moment.",
+   "bullets": [
+    "Gold tone stainless steel",
+    "Band about 3.5 mm wide, stone about 5 mm long",
+    "10 birth months, US sizes 6, 7 and 8"
+   ],
+   "price": "About $18",
+   "name": "Birthstone Ring",
+   "sub": "10 birth months\nUS sizes 6, 7, 8",
+   "cover": "c1",
+   "slides": [
+    [
+     "c5",
+     ""
+    ],
+    [
+     "c4",
+     ""
+    ],
+    [
+     "c2",
+     ""
+    ],
+    [
+     "c6",
+     ""
+    ],
+    [
+     "c3",
+     ""
+    ],
+    [
+     "c2",
+     "Zirconia, about 5 mm long",
+     {
+      "zoom": [
+       0.46,
+       0.25,
+       1.9
+      ]
+     }
+    ],
+    [
+     "c1",
+     "Gold tone stainless steel",
+     {
+      "zoom": [
+       0.4,
+       0.58,
+       1.5
+      ]
+     }
+    ],
+    [
+     "c1",
+     "Your month, or hers? Comment below"
+    ]
+   ],
+   "end": "c5"
+  }
+ ],
+ "pins": []
+}
