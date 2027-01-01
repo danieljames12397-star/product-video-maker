@@ -55,7 +55,7 @@ def overlay_end(name, price, path):
     d.text((W // 2, y + 14), f'{price} · Free tracked shipping', font=F(DM, 40, 700), fill=DK, anchor='ma')
     d.text((W // 2, y + 74), 'Shop: link in bio / caption', font=F(DM, 32, 400), fill=DK, anchor='ma')
     if promo.card():
-        d.text((W // 2, y + 124), promo.card(), font=F(DM, 32, 700), fill=GD, anchor='ma')
+        d.text((W // 2, y + 124), promo.card(), font=F(DM, 28, 700), fill=GD, anchor='ma')
     im.save(path)
 
 
