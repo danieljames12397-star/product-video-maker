@@ -63,6 +63,17 @@
     "next_version_not_before": "2027-01-01",
     "segments": "a0e97a 5-9s, 409cdc 3-6s, 5067c9 1-4s + 13.8-16.6s, 409cdc 8.2-10.8s",
     "note": "music-only: ElevenLabs free generations busy, take did not start (not charged)"
+   },
+   {
+    "date": "2027-01-01",
+    "video": "assets/videos/lumiva/clip-09-2027-01-01.mp4",
+    "voice": "Emma",
+    "track": 6,
+    "hook": "Put these on and the outfit is done",
+    "first_post": "2027-01-02",
+    "next_version_not_before": "2027-01-07",
+    "segments": "409cdc 0.3-2.8 + 6-9, a0e97a 9.5-13.5 + 0.5-3, 5067c9 5.2-9.2 + 14-17",
+    "note": "third and last version for 09 (max 3)"
    }
   ],
   "10": [
@@ -138,6 +149,7 @@
   "2026-12-26: repo clone was on a detached HEAD; check `git status -sb` shows main before committing. ElevenLabs answered 'free generations busy', so 09 v2 is music-only (no captions).",
   "2026-12-27: clip 10 is a 5.4 s slideshow of 5 stills; v2 cut each scene and slowed it 5x (minterpolate blend) in scratch files. Clone was on detached HEAD again; checked out main.",
   "2026-12-28: Loader 7485373 needs path '<commit sha>/queue/...' (plain path gives Not Found). Reels again saved without video_url/title; repaired. New product 24 Birthstone Ring: CJ has no videos, no photos in assets/lumiva/src yet.",
-  "2026-12-29: no new Square products. 03 v2 made (Emma, ElevenLabs word timings). Reels again saved without video_url/title; repaired."
+  "2026-12-29: no new Square products. 03 v2 made (Emma, ElevenLabs word timings). Reels again saved without video_url/title; repaired.",
+  "2027-01-01: no new Square products. 09 v3 made (Emma, ElevenLabs word timings), scheduled Jan 2 (TikTok/Reels) + Jan 3 (success_fuel). Reels again saved without video_url/title; repaired. Clone was on detached HEAD again."
  ]
 }
