@@ -153,6 +153,13 @@
    "date": "2027-01-16",
    "hook": "Pearls that work with jeans.",
    "cover": "c1"
+  },
+  {
+   "key": "r0109",
+   "p": "24",
+   "date": "2027-01-09",
+   "hook": "Which color is your birth month?",
+   "cover": "c1"
   }
  ],
  "pins": [
