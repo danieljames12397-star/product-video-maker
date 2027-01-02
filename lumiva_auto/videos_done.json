@@ -95,6 +95,17 @@
     "first_post": "2026-12-28",
     "next_version_not_before": "2027-01-02",
     "segments": "a0deb1 scenes slowed 5x: four-pair 4.4s, gold dims 2.28s (crop weight text), silver dims 3.36s (crop), box 0s, ceramic 1.2s"
+   },
+   {
+    "date": "2027-01-02",
+    "video": "assets/videos/lumiva/clip-10-2027-01-02.mp4",
+    "voice": "Emma",
+    "track": 0,
+    "hook": "Chunky look, light enough for all day",
+    "first_post": "2027-01-04",
+    "next_version_not_before": "2027-01-09",
+    "segments": "a0deb1 stills with slow zoom: gold+silver pile 4.9s, gold dims 2.5s (crop 700x460+218+230, no text), ceramic 1.5s, silver dims 3.8s (same crop), box 0.5s",
+    "note": "third and last version for 10 (max 3)"
    }
   ],
   "01": [
@@ -162,6 +173,7 @@
   "2026-12-28: Loader 7485373 needs path '<commit sha>/queue/...' (plain path gives Not Found). Reels again saved without video_url/title; repaired. New product 24 Birthstone Ring: CJ has no videos, no photos in assets/lumiva/src yet.",
   "2026-12-29: no new Square products. 03 v2 made (Emma, ElevenLabs word timings). Reels again saved without video_url/title; repaired.",
   "2027-01-01: no new Square products. 09 v3 made (Emma, ElevenLabs word timings), scheduled Jan 2 (TikTok/Reels) + Jan 3 (success_fuel). Reels again saved without video_url/title; repaired. Clone was on detached HEAD again.",
-  "2027-01-02: owner asked in chat for an extra Halo Ring video with his AI model (auburn hair, made in Canva). Threads + @success_fuel_drive Jan 2 19:05 JST, Deco TikTok 23:45, IG/FB Reels Jan 3 06:05. Not made from CJ clips. Keep the 'Model is AI-generated' text and AI labels."
+  "2027-01-02: owner asked in chat for an extra Halo Ring video with his AI model (auburn hair, made in Canva). Threads + @success_fuel_drive Jan 2 19:05 JST, Deco TikTok 23:45, IG/FB Reels Jan 3 06:05. Not made from CJ clips. Keep the 'Model is AI-generated' text and AI labels.",
+  "2027-01-02 (evening run): no new Square products, no new CJ files. 10 v3 made (Emma, ElevenLabs word timings, still-frame slow zooms), scheduled Jan 4 (TikTok/Reels) + Jan 5 (success_fuel). Reels again saved without video_url/title; repaired. Clone was on detached HEAD again."
  ]
 }
