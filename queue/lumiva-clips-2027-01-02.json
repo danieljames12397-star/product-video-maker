@@ -1,0 +1,52 @@
+[
+ {
+  "key": "lumiva-clip-07-2027-01-02-threads-deco",
+  "network": "threads",
+  "publish_at": "2027-01-02T10:00:00.000Z",
+  "status": "pending",
+  "product": "Lumiva – Halo Solitaire Ring",
+  "caption": "",
+  "first_comment": "",
+  "media_json": "{\"query\": \"mutation P($i: CreatePostInput!) { createPost(input: $i) { ... on PostActionSuccess { post { id } } ... on MutationError { message } } }\", \"variables\": {\"i\": {\"channelId\": \"6af010d662b70b94b0ba28ff\", \"schedulingType\": \"automatic\", \"mode\": \"shareNow\", \"text\": \"POV: you found the ring ✨\\n\\nA halo of tiny stones on a slim 18K gold plated sterling silver band. US sizes 6, 7 and 8.\\n\\nAbout $31 · free tracked shipping\\nShop it here 👉 https://lumiva-jewelry.square.site/product/halo-solitaire-ring-18k-gold-plated-sterling-silver/KGYEFWX2RQCMKJLLV7P3YDLC?utm_source=threads&utm_medium=social&utm_campaign=lumiva_clips&utm_content=clip07ai\\n\\nModel is AI-generated. Ring photos show the real product.\", \"assets\": [{\"video\": {\"url\": \"https://raw.githubusercontent.com/danieljames12397-star/product-video-maker/main/assets/videos/lumiva/clip-07-2027-01-02-ai.mp4\"}}]}}}"
+ },
+ {
+  "key": "lumiva-clip-07-2027-01-02-tiktok-success",
+  "network": "threads",
+  "publish_at": "2027-01-02T10:00:00.000Z",
+  "status": "pending",
+  "product": "Lumiva – Halo Solitaire Ring",
+  "caption": "",
+  "first_comment": "",
+  "media_json": "{\"query\": \"mutation P($i: CreatePostInput!) { createPost(input: $i) { ... on PostActionSuccess { post { id } } ... on MutationError { message } } }\", \"variables\": {\"i\": {\"channelId\": \"6afc449bece6dfde5ff68a39\", \"schedulingType\": \"automatic\", \"mode\": \"shareNow\", \"needsApproval\": false, \"text\": \"POV: you found the ring ✨\\n\\n✓ 18K gold plated 925 sterling silver\\n✓ Sparkling centre stone with a halo of tiny stones\\n✓ US sizes 6, 7 and 8\\n\\nHalo Solitaire Ring, about $31. Free tracked shipping to the US, UK, Canada, Australia & Europe.\\nComment RING for the link, or shop: https://lumiva-jewelry.square.site/product/halo-solitaire-ring-18k-gold-plated-sterling-silver/KGYEFWX2RQCMKJLLV7P3YDLC?utm_source=tiktok&utm_medium=social&utm_campaign=tiktok_success_fuel&utm_content=clip07ai\\n\\n🎁 First order? Use code WELCOME10 for ¥500 (about $3) off orders of ¥4,960 (about $31) or more.\\n\\nModel is AI-generated. Ring photos show the real product.\\n\\n#haloring #solitairering #goldring #daintyjewelry #giftforher\", \"assets\": [{\"video\": {\"url\": \"https://raw.githubusercontent.com/danieljames12397-star/product-video-maker/main/assets/videos/lumiva/clip-07-2027-01-02-ai.mp4\"}}], \"metadata\": {\"tiktok\": {\"isBrandOrganic\": true, \"isAiGenerated\": true}}}}}"
+ },
+ {
+  "key": "lumiva-clip-07-2027-01-02-tiktok",
+  "network": "tiktok",
+  "publish_at": "2027-01-02T10:00:00.000Z",
+  "status": "pending",
+  "product": "Lumiva – Halo Solitaire Ring",
+  "caption": "",
+  "first_comment": "",
+  "media_json": "{\"content\": \"POV: you found the ring ✨\\n\\n✓ 18K gold plated 925 sterling silver\\n✓ Sparkling centre stone with a halo of tiny stones\\n✓ US sizes 6, 7 and 8\\n\\nHalo Solitaire Ring, about $31. Free tracked shipping to the US, UK, Canada, Australia & Europe.\\nComment RING for the link, or shop: https://lumiva-jewelry.square.site/product/halo-solitaire-ring-18k-gold-plated-sterling-silver/KGYEFWX2RQCMKJLLV7P3YDLC?utm_source=tiktok&utm_medium=social&utm_campaign=lumiva_clips&utm_content=clip07ai\\n\\n🎁 First order? Use code WELCOME10 for ¥500 (about $3) off orders of ¥4,960 (about $31) or more.\\n\\nModel is AI-generated. Ring photos show the real product.\\n\\n#haloring #solitairering #goldring #daintyjewelry #giftforher\", \"mediaItems\": [{\"type\": \"video\", \"url\": \"https://raw.githubusercontent.com/danieljames12397-star/product-video-maker/main/assets/videos/lumiva/clip-07-2027-01-02-ai.mp4\"}], \"platforms\": [{\"platform\": \"tiktok\", \"accountId\": \"6af02036edbf0fab4ff9dd42\"}], \"scheduledFor\": \"2027-01-02T14:45:00.000Z\", \"tiktokSettings\": {\"privacyLevel\": \"PUBLIC_TO_EVERYONE\", \"allowComment\": true, \"contentPreviewConfirmed\": true, \"expressConsentGiven\": true, \"commercialContentType\": \"none\", \"allowDuet\": true, \"allowStitch\": true, \"description\": \"POV: you found the ring ✨\\n\\n✓ 18K gold plated 925 sterling silver\\n✓ Sparkling centre stone with a halo of tiny stones\\n✓ US sizes 6, 7 and 8\\n\\nHalo Solitaire Ring, about $31. Free tracked shipping to the US, UK, Canada, Australia & Europe.\\nComment RING for the link, or shop: https://lumiva-jewelry.square.site/product/halo-solitaire-ring-18k-gold-plated-sterling-silver/KGYEFWX2RQCMKJLLV7P3YDLC?utm_source=tiktok&utm_medium=social&utm_campaign=lumiva_clips&utm_content=clip07ai\\n\\n🎁 First order? Use code WELCOME10 for ¥500 (about $3) off orders of ¥4,960 (about $31) or more.\\n\\nModel is AI-generated. Ring photos show the real product.\\n\\n#haloring #solitairering #goldring #daintyjewelry #giftforher\", \"videoMadeWithAi\": true}}"
+ },
+ {
+  "key": "lumiva-clip-07-2027-01-02-ig_reel",
+  "network": "ig_reel",
+  "publish_at": "2027-01-02T21:00:00.000Z",
+  "status": "pending",
+  "product": "Lumiva – Halo Solitaire Ring",
+  "caption": "POV: you found the ring ✨\n\n✓ 18K gold plated 925 sterling silver\n✓ Sparkling centre stone with a halo of tiny stones\n✓ US sizes 6, 7 and 8\n\nAbout $31 · Free tracked shipping to the US, UK, Canada, Australia & Europe ✨\n\nComment RING and I'll send you the link. It's also in the comments 👇\n\n🎁 First order? Use code WELCOME10 for ¥500 (about $3) off orders of ¥4,960 (about $31) or more.\n\nModel is AI-generated. Ring photos show the real product.\n\n#haloring #solitairering #goldring #daintyjewelry #giftforher",
+  "first_comment": "Shop it here 👉 https://lumiva-jewelry.square.site/product/halo-solitaire-ring-18k-gold-plated-sterling-silver/KGYEFWX2RQCMKJLLV7P3YDLC?utm_source=instagram&utm_medium=social&utm_campaign=lumiva_clips&utm_content=clip07ai",
+  "video_url": "https://raw.githubusercontent.com/danieljames12397-star/product-video-maker/main/assets/videos/lumiva/clip-07-2027-01-02-ai.mp4"
+ },
+ {
+  "key": "lumiva-clip-07-2027-01-02-fb_reel",
+  "network": "fb_reel",
+  "publish_at": "2027-01-02T21:00:00.000Z",
+  "status": "pending",
+  "product": "Lumiva – Halo Solitaire Ring",
+  "title": "Halo Solitaire Ring",
+  "caption": "POV: you found the ring ✨\n\n✓ 18K gold plated 925 sterling silver\n✓ Sparkling centre stone with a halo of tiny stones\n✓ US sizes 6, 7 and 8\n\nAbout $31 · Free tracked shipping to the US, UK, Canada, Australia & Europe ✨\nComment RING or shop here: https://lumiva-jewelry.square.site/product/halo-solitaire-ring-18k-gold-plated-sterling-silver/KGYEFWX2RQCMKJLLV7P3YDLC?utm_source=facebook&utm_medium=social&utm_campaign=lumiva_clips&utm_content=clip07ai\n\n🎁 First order? Use code WELCOME10 for ¥500 (about $3) off orders of ¥4,960 (about $31) or more.\n\nModel is AI-generated. Ring photos show the real product.\n\n#haloring #solitairering #goldring #daintyjewelry #giftforher",
+  "video_url": "https://raw.githubusercontent.com/danieljames12397-star/product-video-maker/main/assets/videos/lumiva/clip-07-2027-01-02-ai.mp4"
+ }
+]

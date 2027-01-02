@@ -139,6 +139,17 @@
     "next_version_not_before": "2027-01-05",
     "segments": "b0e5e1 21-25.5, 3-7, 15-19, 12-15, 0.3-3.8 (crop y>=300)"
    }
+  ],
+  "07": [
+   {
+    "date": "2027-01-02",
+    "video": "assets/videos/lumiva/clip-07-2027-01-02-ai.mp4",
+    "voice": "none yet (ElevenLabs busy)",
+    "track": "holizna-vintage",
+    "hook": "POV: you found the ring",
+    "first_post": "2027-01-02",
+    "next_version_not_before": "2027-01-09"
+   }
   ]
  },
  "pending_downloads": {},
@@ -150,6 +161,7 @@
   "2026-12-27: clip 10 is a 5.4 s slideshow of 5 stills; v2 cut each scene and slowed it 5x (minterpolate blend) in scratch files. Clone was on detached HEAD again; checked out main.",
   "2026-12-28: Loader 7485373 needs path '<commit sha>/queue/...' (plain path gives Not Found). Reels again saved without video_url/title; repaired. New product 24 Birthstone Ring: CJ has no videos, no photos in assets/lumiva/src yet.",
   "2026-12-29: no new Square products. 03 v2 made (Emma, ElevenLabs word timings). Reels again saved without video_url/title; repaired.",
-  "2027-01-01: no new Square products. 09 v3 made (Emma, ElevenLabs word timings), scheduled Jan 2 (TikTok/Reels) + Jan 3 (success_fuel). Reels again saved without video_url/title; repaired. Clone was on detached HEAD again."
+  "2027-01-01: no new Square products. 09 v3 made (Emma, ElevenLabs word timings), scheduled Jan 2 (TikTok/Reels) + Jan 3 (success_fuel). Reels again saved without video_url/title; repaired. Clone was on detached HEAD again.",
+  "2027-01-02: owner asked in chat for an extra Halo Ring video with his AI model (auburn hair, made in Canva). Threads + @success_fuel_drive Jan 2 19:05 JST, Deco TikTok 23:45, IG/FB Reels Jan 3 06:05. Not made from CJ clips. Keep the 'Model is AI-generated' text and AI labels."
  ]
 }
